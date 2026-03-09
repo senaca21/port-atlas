@@ -1,0 +1,82 @@
+[
+  {
+    "id": "singapore",
+    "name": "Port of Singapore",
+    "country": "Singapore",
+    "latitude": 1.2644,
+    "longitude": 103.8240,
+    "description": "One of the busiest container ports in the world, handling about one-fifth of global container transshipment."
+  },
+  {
+    "id": "shanghai",
+    "name": "Port of Shanghai",
+    "country": "China",
+    "latitude": 31.2304,
+    "longitude": 121.4737,
+    "description": "The world's largest container port by volume, located at the mouth of the Yangtze River."
+  },
+  {
+    "id": "rotterdam",
+    "name": "Port of Rotterdam",
+    "country": "Netherlands",
+    "latitude": 51.9225,
+    "longitude": 4.4792,
+    "description": "Europe's largest seaport by cargo throughput, gateway to the European hinterland."
+  },
+  {
+    "id": "dubai",
+    "name": "Jebel Ali Port",
+    "country": "United Arab Emirates",
+    "latitude": 25.0142,
+    "longitude": 55.0644,
+    "description": "The largest man-made harbor and the biggest port in the Middle East."
+  },
+  {
+    "id": "los-angeles",
+    "name": "Port of Los Angeles",
+    "country": "United States",
+    "latitude": 33.7544,
+    "longitude": -118.2711,
+    "description": "The busiest container port in the Western Hemisphere."
+  },
+  {
+    "id": "hamburg",
+    "name": "Port of Hamburg",
+    "country": "Germany",
+    "latitude": 53.5438,
+    "longitude": 9.9916,
+    "description": "Germany's largest port and a major hub for European trade."
+  },
+  {
+    "id": "antwerp",
+    "name": "Port of Antwerp",
+    "country": "Belgium",
+    "latitude": 51.2213,
+    "longitude": 4.4051,
+    "description": "Second-largest European port and a key chemical and general cargo hub."
+  },
+  {
+    "id": "busan",
+    "name": "Port of Busan",
+    "country": "South Korea",
+    "latitude": 35.1028,
+    "longitude": 129.0403,
+    "description": "South Korea's largest port and the sixth-busiest container port globally."
+  },
+  {
+    "id": "hong-kong",
+    "name": "Port of Hong Kong",
+    "country": "Hong Kong",
+    "latitude": 22.3193,
+    "longitude": 114.1694,
+    "description": "A major hub for international trade and one of the busiest container ports."
+  },
+  {
+    "id": "tokyo",
+    "name": "Port of Tokyo",
+    "country": "Japan",
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "description": "Japan's largest port by cargo volume, serving the Greater Tokyo area."
+  }
+]
