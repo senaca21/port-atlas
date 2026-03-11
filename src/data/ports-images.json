@@ -1,0 +1,1400 @@
+{
+  "shanghai": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_of_Shanghai%2C_Yangshan_Deep-water_Harbour_Zone%2C_02.jpg/960px-Port_of_Shanghai%2C_Yangshan_Deep-water_Harbour_Zone%2C_02.jpg",
+    "source": "Wikimedia Commons",
+    "author": "The original uploader was Alex Needham at English Wikipedia.",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Shanghai%2C%20Yangshan%20Deep-water%20Harbour%20Zone%2C%2002.jpg"
+  },
+  "singapore": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Port_of_Singapore_behind_Resorts_World_Station%2C_Sentosa_-_2019.jpg/960px-Port_of_Singapore_behind_Resorts_World_Station%2C_Sentosa_-_2019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Nigos",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Singapore%20behind%20Resorts%20World%20Station%2C%20Sentosa%20-%202019.jpg"
+  },
+  "ningbo-zhoushan": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Port_Zones_of_Ningbo-Zhoushan_Port.png/960px-Port_Zones_of_Ningbo-Zhoushan_Port.png",
+    "source": "Wikimedia Commons",
+    "author": "OpenStreetMap contributors",
+    "license": "ODbL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Zones%20of%20Ningbo-Zhoushan%20Port.png"
+  },
+  "shenzhen": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Shenzhen_Bay_Bridge_To_HK_on_Shenzhen_Side.jpg/960px-Shenzhen_Bay_Bridge_To_HK_on_Shenzhen_Side.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Sparktour",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenzhen%20Bay%20Bridge%20To%20HK%20on%20Shenzhen%20Side.jpg"
+  },
+  "qingdao": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Qingdao_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "scebn",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qingdao%20port.jpg"
+  },
+  "guangzhou": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Huangpu_Military_Academy%2C_Guangzhou_%285929335166%29.jpg/960px-Huangpu_Military_Academy%2C_Guangzhou_%285929335166%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Eduardo M. C.",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huangpu%20Military%20Academy%2C%20Guangzhou%20(5929335166).jpg"
+  },
+  "busan": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/960px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Martin Pueschel Eastberliner",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea%20busan%20pusan%20harbour%20cargo%20container%20terminal.JPG"
+  },
+  "tianjin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/AprilHazeAtTianjinPort.jpg/960px-AprilHazeAtTianjinPort.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Arrorro",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AprilHazeAtTianjinPort.jpg"
+  },
+  "dubai-jebel-ali": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Jebel_Ali_Port_2_Imresolt.jpg/960px-Jebel_Ali_Port_2_Imresolt.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Imre Solt",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jebel%20Ali%20Port%202%20Imresolt.jpg"
+  },
+  "port-klang": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Northport_Malaysia_Wharve.JPG/960px-Northport_Malaysia_Wharve.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Hafiz343",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northport%20Malaysia%20Wharve.JPG"
+  },
+  "rotterdam": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/AIDAperla_in_Rotterdam_-_September_2019.jpg/960px-AIDAperla_in_Rotterdam_-_September_2019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIDAperla%20in%20Rotterdam%20-%20September%202019.jpg"
+  },
+  "hong-kong": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Port_of_Hong_Kong%2C_Hong_Kong_%282025-01-10-14-33-51_UMBRA-10%29.tiff/lossy-page1-800px-Port_of_Hong_Kong%2C_Hong_Kong_%282025-01-10-14-33-51_UMBRA-10%29.tiff.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Umbra Lab, Inc.",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Hong%20Kong%2C%20Hong%20Kong%20(2025-01-10-14-33-51%20UMBRA-10).tiff"
+  },
+  "antwerp": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Logo-Port_of_Antwerp_Bruges.png/960px-Logo-Port_of_Antwerp_Bruges.png",
+    "source": "Wikimedia Commons",
+    "author": "Port of Antwerp-Bruges",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logo-Port%20of%20Antwerp%20Bruges.png"
+  },
+  "xiamen": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Haicang_Bridge_-_seen_from_south_-_DSCF9318.JPG/960px-Haicang_Bridge_-_seen_from_south_-_DSCF9318.JPG",
+    "source": "Wikimedia Commons",
+    "author": "User:Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haicang%20Bridge%20-%20seen%20from%20south%20-%20DSCF9318.JPG"
+  },
+  "tanjung-pelepas": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tanjungpelepas.jpg/960px-Tanjungpelepas.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Xtrememachineuk at English Wikipedia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanjungpelepas.jpg"
+  },
+  "los-angeles": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Port_of_Los_Angeles_and_Cabrillo_marina.jpg/960px-Port_of_Los_Angeles_and_Cabrillo_marina.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Harry Chase, Los Angeles Times",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Los%20Angeles%20and%20Cabrillo%20marina.jpg"
+  },
+  "tanger-med": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Porte-conteneurs_Maersk_Congo_Tanger_med.jpg/960px-Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Bertrand SOUBEYRAND",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porte-conteneurs%20Maersk%20Congo%20Tanger%20med.jpg"
+  },
+  "taicang": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Navire_JOSCO_TAICANG_%C3%A0_quai.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Farid mernissi",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navire%20JOSCO%20TAICANG%20%C3%A0%20quai.jpg"
+  },
+  "long-beach": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/The_port_of_Long_Beach_by_Don_Ramey_Logan.jpg/960px-The_port_of_Long_Beach_by_Don_Ramey_Logan.jpg",
+    "source": "Wikimedia Commons",
+    "author": "© 2022",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20port%20of%20Long%20Beach%20by%20Don%20Ramey%20Logan.jpg"
+  },
+  "laem-chabang": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Carl_Vinson_Carrier_Strike_Group_Arrives_at_Port_Laem_Chabang%2C_Thailand_%288843215%29.jpg/960px-Carl_Vinson_Carrier_Strike_Group_Arrives_at_Port_Laem_Chabang%2C_Thailand_%288843215%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "U.S. Navy photo by Seaman Kenneth Ostas",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl%20Vinson%20Carrier%20Strike%20Group%20Arrives%20at%20Port%20Laem%20Chabang%2C%20Thailand%20(8843215).jpg"
+  },
+  "kaohsiung": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Cityscape_of_Kaohsiung%2C_Taiwan_202303.jpg/960px-Cityscape_of_Kaohsiung%2C_Taiwan_202303.jpg",
+    "source": "Wikimedia Commons",
+    "author": "臺灣港務股份有限公司高雄港務分公司",
+    "license": "Attribution",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cityscape%20of%20Kaohsiung%2C%20Taiwan%20202303.jpg"
+  },
+  "ho-chi-minh": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/R%C3%ADo_Saig%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_19.JPG/960px-R%C3%ADo_Saig%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_19.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo%20Saig%C3%B3n%2C%20Ciudad%20Ho%20Chi%20Minh%2C%20Vietnam%2C%202013-08-14%2C%20DD%2019.JPG"
+  },
+  "beibu-gulf": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Functional_extinction_of_dugongs_in_China.pdf/page1-960px-Functional_extinction_of_dugongs_in_China.pdf.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Lin, Mingli; Turvey, Samuel T.; Han, Chouting; Huang, Xiaoyu; Mazaris, Antonios D.; Liu, Mingming; Ma, Heidi; Yang, Zixin; Tang, Xiaoming; Li, Songhai",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Functional%20extinction%20of%20dugongs%20in%20China.pdf"
+  },
+  "new-york-new-jersey": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/New_York_-_New_Jersey_container_port_traffic.webp/960px-New_York_-_New_Jersey_container_port_traffic.webp.png",
+    "source": "Wikimedia Commons",
+    "author": "Wikideas1",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:New%20York%20-%20New%20Jersey%20container%20port%20traffic.webp"
+  },
+  "mundra": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Adani_Mundra_Port_Kutch_Gujarat.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Emperor Genius (talk)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adani%20Mundra%20Port%20Kutch%20Gujarat.jpg"
+  },
+  "tanjung-priok": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Port_of_Tanjung_Priok_2006.jpg/960px-Port_of_Tanjung_Priok_2006.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Niels Johannes",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Tanjung%20Priok%202006.jpg"
+  },
+  "hamburg": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Hamburg%2C_St.-Pauli-Fischmarkt%2C_Fischauktionshalle_--_2016_--_3087.jpg/960px-Hamburg%2C_St.-Pauli-Fischmarkt%2C_Fischauktionshalle_--_2016_--_3087.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg%2C%20St.-Pauli-Fischmarkt%2C%20Fischauktionshalle%20--%202016%20--%203087.jpg"
+  },
+  "colombo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/SL_Colombo_asv2020-01_img06_Sea_port.jpg/960px-SL_Colombo_asv2020-01_img06_Sea_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SL%20Colombo%20asv2020-01%20img06%20Sea%20port.jpg"
+  },
+  "hai-phong": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ch%C3%B9a_V%E1%BA%BD_Terminal%2C_Port_of_H%E1%BA%A3i_Ph%C3%B2ng.JPG/960px-Ch%C3%B9a_V%E1%BA%BD_Terminal%2C_Port_of_H%E1%BA%A3i_Ph%C3%B2ng.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Phó Nháy",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a%20V%E1%BA%BD%20Terminal%2C%20Port%20of%20H%E1%BA%A3i%20Ph%C3%B2ng.JPG"
+  },
+  "cai-mep": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Nouvelle_m%C3%A9thode_pour_apprendre_%C3%A0_bien_lire_%28microforme%29_%28IA_cihm_35658%29.pdf/page1-960px-Nouvelle_m%C3%A9thode_pour_apprendre_%C3%A0_bien_lire_%28microforme%29_%28IA_cihm_35658%29.pdf.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Palairet, J. (Jean), 1697-1774",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nouvelle%20m%C3%A9thode%20pour%20apprendre%20%C3%A0%20bien%20lire%20(microforme)%20(IA%20cihm%2035658).pdf"
+  },
+  "jawaharlal-nehru": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Thane_Creek_and_Elephanta_Island_03-2016_-_img27_view_from_Cannon_Hill.jpg/960px-Thane_Creek_and_Elephanta_Island_03-2016_-_img27_view_from_Cannon_Hill.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thane%20Creek%20and%20Elephanta%20Island%2003-2016%20-%20img27%20view%20from%20Cannon%20Hill.jpg"
+  },
+  "rizhao": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rizhao_sea_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Smainali3",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rizhao%20sea%20port.jpg"
+  },
+  "lianyungang": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Port_of_Lianyungang_IMG_8986.jpg/960px-Port_of_Lianyungang_IMG_8986.jpg",
+    "source": "Wikimedia Commons",
+    "author": "David290",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Lianyungang%20IMG%208986.jpg"
+  },
+  "yingkou": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Battle_of_Yingkou.jpg/960px-Battle_of_Yingkou.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Japan :s.n.,1895, Scanned by Pritzker Military Library",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle%20of%20Yingkou.jpg"
+  },
+  "savannah": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Port_of_Savannah_2.jpeg/960px-Port_of_Savannah_2.jpeg",
+    "source": "Wikimedia Commons",
+    "author": "US Army Corps of Engineers",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Savannah%202.jpeg"
+  },
+  "jeddah": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Jeddah_Islamic_Port.jpg/960px-Jeddah_Islamic_Port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Meshari Alawfi",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeddah%20Islamic%20Port.jpg"
+  },
+  "manila": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Aerial_view_of_the_port_of_Manila%2C_2019.jpg/960px-Aerial_view_of_the_port_of_Manila%2C_2019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Photographer: Mosbatho",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial%20view%20of%20the%20port%20of%20Manila%2C%202019.jpg"
+  },
+  "santos": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Port_Santos.jpg/960px-Port_Santos.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Claus Bunks aka Afrobrasil on flickr",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Santos.jpg"
+  },
+  "valencia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Valence_Port_%282%29.jpg/960px-Valence_Port_%282%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Codex (changes by User:TravelerFromEuropeanUnion)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valence%20Port%20(2).jpg"
+  },
+  "abu-dhabi": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Dubai_-_View_from_the_Burj_Khalifa_-_Port_Rashid_-_Deira_Islands_-_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D8%B1_%D9%85%D9%86_%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9_-_%D9%85%D9%8A%D9%86%D8%A7%D8%A1_%D8%B1%D8%A7%D8%B4%D8%AF_-_%D8%AC%D8%B2%D8%B1_%D8%AF%D9%8A%D8%B1%D8%A9_-_panoramio.jpg/960px-Dubai_-_View_from_the_Burj_Khalifa_-_Port_Rashid_-_Deira_Islands_-_%D8%A7%D9%84%D9%85%D9%86%D8%B8%D8%B1_%D9%85%D9%86_%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9_-_%D9%85%D9%8A%D9%86%D8%A7%D8%A1_%D8%B1%D8%A7%D8%B4%D8%AF_-_%D8%AC%D8%B2%D8%B1_%D8%AF%D9%8A%D8%B1%D8%A9_-_panoramio.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Edgar El",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubai%20-%20View%20from%20the%20Burj%20Khalifa%20-%20Port%20Rashid%20-%20Deira%20Islands%20-%20%D8%A7%D9%84%D9%85%D9%86%D8%B8%D8%B1%20%D9%85%D9%86%20%D8%A8%D8%B1%D8%AC%20%D8%AE%D9%84%D9%8A%D9%81%D8%A9%20-%20%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%B1%D8%A7%D8%B4%D8%AF%20-%20%D8%AC%D8%B2%D8%B1%20%D8%AF%D9%8A%D8%B1%D8%A9%20-%20panoramio.jpg"
+  },
+  "dalian": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Dalian_Liaoning_China_Crane-booms-in-Dalian-harbour-01.jpg/960px-Dalian_Liaoning_China_Crane-booms-in-Dalian-harbour-01.jpg",
+    "source": "Wikimedia Commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalian%20Liaoning%20China%20Crane-booms-in-Dalian-harbour-01.jpg"
+  },
+  "colon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Colon_Panama_Container_Port_0691.jpg/960px-Colon_Panama_Container_Port_0691.jpg",
+    "source": "Wikimedia Commons",
+    "author": "ImagePerson",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colon%20Panama%20Container%20Port%200691.jpg"
+  },
+  "yantai": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Container_and_Passenger_Carrier_%E9%A6%99%E9%9B%AA%E8%98%AD_Xiang_Xue_Lan.jpg/960px-Container_and_Passenger_Carrier_%E9%A6%99%E9%9B%AA%E8%98%AD_Xiang_Xue_Lan.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ffggss",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container%20and%20Passenger%20Carrier%20%E9%A6%99%E9%9B%AA%E8%98%AD%20Xiang%20Xue%20Lan.jpg"
+  },
+  "piraeus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Attica_06-13_Piraeus_01_Port.jpg/960px-Attica_06-13_Piraeus_01_Port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attica%2006-13%20Piraeus%2001%20Port.jpg"
+  },
+  "algeciras": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Puerto_de_la_bahia_de_Algeciras.jpg/960px-Puerto_de_la_bahia_de_Algeciras.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Adam Cli",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto%20de%20la%20bahia%20de%20Algeciras.jpg"
+  },
+  "tokyo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Ship_at_the_entrance_of_Tokyo_port_4.jpg/960px-Ship_at_the_entrance_of_Tokyo_port_4.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Syced",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ship%20at%20the%20entrance%20of%20Tokyo%20port%204.jpg"
+  },
+  "bremen": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Bremerhaven_-_Weser_-_Port_02.jpg/960px-Bremerhaven_-_Weser_-_Port_02.jpg",
+    "source": "Wikimedia Commons",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bremerhaven%20-%20Weser%20-%20Port%2002.jpg"
+  },
+  "port-said": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/PortSaidEgypt2_byDanielCsorfoly.JPG/960px-PortSaidEgypt2_byDanielCsorfoly.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Daniel Csörföly",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PortSaidEgypt2%20byDanielCsorfoly.JPG"
+  },
+  "tanjung-perak": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/21_Bus_Khusus_Penumpang_Kapal_Milik_Perum_DAMRI_trayek_Tanjung_Perak_-_Purabaya_terparkir_di_depan_Terminal_Penumpang_Gapura_Surya_Nusantara_Pelabuhan_Tanjung_Perak_%28cropped%29.jpg/960px-thumbnail.jpg",
+    "source": "Wikimedia Commons",
+    "author": "id:User:Mujionomaruf",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:21%20Bus%20Khusus%20Penumpang%20Kapal%20Milik%20Perum%20DAMRI%20trayek%20Tanjung%20Perak%20-%20Purabaya%20terparkir%20di%20depan%20Terminal%20Penumpang%20Gapura%20Surya%20Nusantara%20Pelabuhan%20Tanjung%20Perak%20(cropped).jpg"
+  },
+  "houston": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Houston_Ship_Channel_Barbours_Cut.jpg/960px-Houston_Ship_Channel_Barbours_Cut.jpg",
+    "source": "Wikimedia Commons",
+    "author": "U.S. Army Corps of Engineers, photographer not specified or unknown",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houston%20Ship%20Channel%20Barbours%20Cut.jpg"
+  },
+  "dongguan": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Dongguangang_Railway_Station.jpg/960px-Dongguangang_Railway_Station.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Lhzss8",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dongguangang%20Railway%20Station.jpg"
+  },
+  "balboa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Balboa_Panama_Port.jpg/960px-Balboa_Panama_Port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Editorpana",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balboa%20Panama%20Port.jpg"
+  },
+  "gioia-tauro": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Gioia_Tauro_port_2006.jpg/960px-Gioia_Tauro_port_2006.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Niels Johannes",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gioia%20Tauro%20port%202006.jpg"
+  },
+  "salalah": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/OM-salalah-hafen.jpg/960px-OM-salalah-hafen.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Balou46",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:OM-salalah-hafen.jpg"
+  },
+  "felixstowe": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Aerial_view_of_the_Port_of_Felixstowe.jpg/960px-Aerial_view_of_the_Port_of_Felixstowe.jpg",
+    "source": "Wikimedia Commons",
+    "author": "John Fielding",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial%20view%20of%20the%20Port%20of%20Felixstowe.jpg"
+  },
+  "vancouver": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Vancouver_%28BC%2C_Canada%29%2C_Vancouver_Harbour_--_2022_--_1997-2009.jpg/960px-Vancouver_%28BC%2C_Canada%29%2C_Vancouver_Harbour_--_2022_--_1997-2009.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vancouver%20(BC%2C%20Canada)%2C%20Vancouver%20Harbour%20--%202022%20--%201997-2009.jpg"
+  },
+  "virginia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Lights_-_Virginia_Beach.jpg/960px-Port_Lights_-_Virginia_Beach.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Accidental Nomad",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Lights%20-%20Virginia%20Beach.jpg"
+  },
+  "seattle-tacoma": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Chronography_of_notable_events_in_the_history_of_the_Northwest_Territory_and_Wayne_County_%28IA_bad1137.0001.001.umich.edu%29.pdf/page1-960px-Chronography_of_notable_events_in_the_history_of_the_Northwest_Territory_and_Wayne_County_%28IA_bad1137.0001.001.umich.edu%29.pdf.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Wayne County Historical and Pioneer Society\nCarlisle, Fred (Frederick), 1828-1906, comp",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chronography%20of%20notable%20events%20in%20the%20history%20of%20the%20Northwest%20Territory%20and%20Wayne%20County%20(IA%20bad1137.0001.001.umich.edu).pdf"
+  },
+  "barcelona": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Port_of_Barcelona.jpg/960px-Port_of_Barcelona.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Alexandar Vujadinovic",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Barcelona.jpg"
+  },
+  "incheon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Port_of_Incheon_Pier_3_Gate.jpg/960px-Port_of_Incheon_Pier_3_Gate.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Alvis Jean",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Incheon%20Pier%203%20Gate.jpg"
+  },
+  "osaka": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Osakaharbornorth-2.jpg/960px-Osakaharbornorth-2.jpg",
+    "source": "Wikimedia Commons",
+    "author": "柏翰 / ポーハン / POHAN's photos",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osakaharbornorth-2.jpg"
+  },
+  "nagoya": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Nagoya_Port_02.jpg/960px-Nagoya_Port_02.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Emran Kassim from Nagoya, Aichi, Japan",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagoya%20Port%2002.jpg"
+  },
+  "yokohama": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Yokohama_Port_20090119.jpg/960px-Yokohama_Port_20090119.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Volfgang",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama%20Port%2020090119.jpg"
+  },
+  "le-havre": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Seaside_and_Breakwater_of_Le_Havre_20140512.jpg/960px-Seaside_and_Breakwater_of_Le_Havre_20140512.jpg",
+    "source": "Wikimedia Commons",
+    "author": "DXR",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seaside%20and%20Breakwater%20of%20Le%20Havre%2020140512.jpg"
+  },
+  "zeebrugge": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Zeebrugge_Belgium_Portal-crane-APM-Terminals-01.jpg/960px-Zeebrugge_Belgium_Portal-crane-APM-Terminals-01.jpg",
+    "source": "Wikimedia Commons",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeebrugge%20Belgium%20Portal-crane-APM-Terminals-01.jpg"
+  },
+  "genoa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Ferry_GNV-BLU_8416308_Genoa_Sep23_A7C_06644.jpg/960px-Ferry_GNV-BLU_8416308_Genoa_Sep23_A7C_06644.jpg",
+    "source": "Wikimedia Commons",
+    "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferry%20GNV-BLU%208416308%20Genoa%20Sep23%20A7C%2006644.jpg"
+  },
+  "durban": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Durban_harbor.jpg/960px-Durban_harbor.jpg",
+    "source": "Wikimedia Commons",
+    "author": "below",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durban%20harbor.jpg"
+  },
+  "melbourne": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Port_Melbourne_Beacon_Cove.jpg/960px-Port_Melbourne_Beacon_Cove.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Donaldytong",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Melbourne%20Beacon%20Cove.jpg"
+  },
+  "sydney": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Sydney_skyline_at_dusk_-_Dec_2008.jpg/960px-Sydney_skyline_at_dusk_-_Dec_2008.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney%20skyline%20at%20dusk%20-%20Dec%202008.jpg"
+  },
+  "oakland": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Port_of_Oakland.jpg/960px-Port_of_Oakland.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Daniel Parks from Berkeley, United States",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Oakland.jpg"
+  },
+  "charleston": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/The_13%2C092-TEU_container_ship_COSCO_Development_works_at_the_Port_of_Charleston%27s_Wando_Welch_Terminal.jpg/960px-The_13%2C092-TEU_container_ship_COSCO_Development_works_at_the_Port_of_Charleston%27s_Wando_Welch_Terminal.jpg",
+    "source": "Wikimedia Commons",
+    "author": "SCPortsWebmaster",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%2013%2C092-TEU%20container%20ship%20COSCO%20Development%20works%20at%20the%20Port%20of%20Charleston's%20Wando%20Welch%20Terminal.jpg"
+  },
+  "gdansk": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Port_of_Gda%C5%84sk-20070402-RM-074628.jpg/960px-Port_of_Gda%C5%84sk-20070402-RM-074628.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Gda%C5%84sk-20070402-RM-074628.jpg"
+  },
+  "montreal": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Cour_de_triage_du_Port_de_Montr%C3%A9al%2C_%C3%A0_l%27extr%C3%A9mit%C3%A9_de_la_rue_de_la_Commune_Est_%28Ville-Marie%29_%2836037284892%29.jpg/960px-Cour_de_triage_du_Port_de_Montr%C3%A9al%2C_%C3%A0_l%27extr%C3%A9mit%C3%A9_de_la_rue_de_la_Commune_Est_%28Ville-Marie%29_%2836037284892%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Parcours riverain - Ville de Montréal from Canada",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cour%20de%20triage%20du%20Port%20de%20Montr%C3%A9al%2C%20%C3%A0%20l'extr%C3%A9mit%C3%A9%20de%20la%20rue%20de%20la%20Commune%20Est%20(Ville-Marie)%20(36037284892).jpg"
+  },
+  "gothenburg": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Schieborg_%28IMO_9188233%29_Gothenburg_2008.jpg/960px-Schieborg_%28IMO_9188233%29_Gothenburg_2008.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Niels Johannes",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schieborg%20(IMO%209188233)%20Gothenburg%202008.jpg"
+  },
+  "fos-marseille": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/The_Sydney_Express_in_the_French_port_of_Fos-sur-Mer_-_1976.png/960px-The_Sydney_Express_in_the_French_port_of_Fos-sur-Mer_-_1976.png",
+    "source": "Wikimedia Commons",
+    "author": "Buonasera",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20Sydney%20Express%20in%20the%20French%20port%20of%20Fos-sur-Mer%20-%201976.png"
+  },
+  "las-palmas": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/View_of_the_Port_of_Las_Palmas_from_the_dock_of_La_Esfinge_%283%29.jpg/960px-View_of_the_Port_of_Las_Palmas_from_the_dock_of_La_Esfinge_%283%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ivanhercaz",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View%20of%20the%20Port%20of%20Las%20Palmas%20from%20the%20dock%20of%20La%20Esfinge%20(3).jpg"
+  },
+  "damietta": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Damietta_-_Egypt_-_panoramio.jpg/960px-Damietta_-_Egypt_-_panoramio.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Tutku Çetinel",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damietta%20-%20Egypt%20-%20panoramio.jpg"
+  },
+  "cape-town": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Cape_Town_%28ZA%29%2C_Waterfront%2C_Kran_--_2024_--_2907.jpg/960px-Cape_Town_%28ZA%29%2C_Waterfront%2C_Kran_--_2024_--_2907.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape%20Town%20(ZA)%2C%20Waterfront%2C%20Kran%20--%202024%20--%202907.jpg"
+  },
+  "mombasa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Port_of_Mombasa.jpg/960px-Port_of_Mombasa.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Andrew Thomas",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Mombasa.jpg"
+  },
+  "dar-es-salaam": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_bird%27s_view_of_the_harbour_in_Dar_es_Salaam.jpg/960px-The_bird%27s_view_of_the_harbour_in_Dar_es_Salaam.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Prof.Chen Hualin",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20bird's%20view%20of%20the%20harbour%20in%20Dar%20es%20Salaam.jpg"
+  },
+  "chennai": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Madras_Port_In_1996.jpg/960px-Madras_Port_In_1996.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ipsingh at English Wikipedia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madras%20Port%20In%201996.jpg"
+  },
+  "visakhapatnam": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Cargo_Ship_and_breakwaters.jpg/960px-Cargo_Ship_and_breakwaters.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Mr.Raj1425",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cargo%20Ship%20and%20breakwaters.jpg"
+  },
+  "kolkata": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Netaji_Subhas_Dock_of_Syama_Prasad_Mookerjee_Port_or_Port_of_Kolkata-1.png/960px-Netaji_Subhas_Dock_of_Syama_Prasad_Mookerjee_Port_or_Port_of_Kolkata-1.png",
+    "source": "Wikimedia Commons",
+    "author": "Syama Prasad Mookerjee Port, Kolkata",
+    "license": "GODL-India",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Netaji%20Subhas%20Dock%20of%20Syama%20Prasad%20Mookerjee%20Port%20or%20Port%20of%20Kolkata-1.png"
+  },
+  "chittagong": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Straddle_carrier_from_Port_of_Chittagong_%2805%29.JPG/960px-Straddle_carrier_from_Port_of_Chittagong_%2805%29.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Moheen Reeyad",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straddle%20carrier%20from%20Port%20of%20Chittagong%20(05).JPG"
+  },
+  "cochin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Cochin_Port_Image.jpg/960px-Cochin_Port_Image.jpg",
+    "source": "Wikimedia Commons",
+    "author": "MoPSW",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cochin%20Port%20Image.jpg"
+  },
+  "karachi": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/PK_Karachi_asv2020-02_img47_container_port.jpg/960px-PK_Karachi_asv2020-02_img47_container_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PK%20Karachi%20asv2020-02%20img47%20container%20port.jpg"
+  },
+  "fujairah": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg/960px-Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ginevrajocosa88",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shipping%20vessel%20anchored%20at%20Fujairah%20Port%20in%20UAE.jpg"
+  },
+  "dammam": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/King_Abdul_Aziz_Port_Landsat.png",
+    "source": "Wikimedia Commons",
+    "author": "NASA Landsat",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%20Abdul%20Aziz%20Port%20Landsat.png"
+  },
+  "aqaba": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/CSCL_Rotterdam_in_Aqaba%2C_Jordan.jpg/960px-CSCL_Rotterdam_in_Aqaba%2C_Jordan.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Xavi Talleda",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSCL%20Rotterdam%20in%20Aqaba%2C%20Jordan.jpg"
+  },
+  "haifa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Port_of_Haifa_2752-1.jpg/960px-Port_of_Haifa_2752-1.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Zvi Roger",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Haifa%202752-1.jpg"
+  },
+  "ashdod": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Ashdod_Port_Aerial_View.jpg/960px-Ashdod_Port_Aerial_View.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Amos Meron",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashdod%20Port%20Aerial%20View.jpg"
+  },
+  "mersin": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/MersinLiman%C4%B1.jpg/960px-MersinLiman%C4%B1.jpg",
+    "source": "Wikimedia Commons",
+    "author": "SeyfettinGündoğdu",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MersinLiman%C4%B1.jpg"
+  },
+  "izmir": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Martine_A_in_Izmir_20110708_a.jpg/960px-Martine_A_in_Izmir_20110708_a.jpg",
+    "source": "Wikimedia Commons",
+    "author": "HG32",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martine%20A%20in%20Izmir%2020110708%20a.jpg"
+  },
+  "constanta": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/USS_Fort_McHenry_pulls_into_Constan%C8%9Ba_for_a_scheduled_port_visit.jpg/960px-USS_Fort_McHenry_pulls_into_Constan%C8%9Ba_for_a_scheduled_port_visit.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Mass Communication Specialist 3rd Class Chris Roys",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:USS%20Fort%20McHenry%20pulls%20into%20Constan%C8%9Ba%20for%20a%20scheduled%20port%20visit.jpg"
+  },
+  "odessa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/PortofOdesa_S2_2022.jpg/960px-PortofOdesa_S2_2022.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Nrg800",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PortofOdesa%20S2%202022.jpg"
+  },
+  "varna": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Port_of_Varna_East.jpg/960px-Port_of_Varna_East.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Photography & Art: Kosi Gramatikoff User:Kosigrim",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Varna%20East.jpg"
+  },
+  "koper": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/960px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAERSK%20HANOI%20Container%20Ship%20(Port%20Koper%20SIKOP%2C%202023).jpg"
+  },
+  "naples": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/The_harbor_of_Naples_and_Vesuvius_at_dawn._Italy.jpg/960px-The_harbor_of_Naples_and_Vesuvius_at_dawn._Italy.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20harbor%20of%20Naples%20and%20Vesuvius%20at%20dawn.%20Italy.jpg"
+  },
+  "livorno": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Moby_Fantasy%2C_moored_at_Port_of_Livorno%2C_01.jpg/960px-Moby_Fantasy%2C_moored_at_Port_of_Livorno%2C_01.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Marcxosm",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moby%20Fantasy%2C%20moored%20at%20Port%20of%20Livorno%2C%2001.jpg"
+  },
+  "cartagena-colombia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Cartagena_port_-_Province_Murcia_-_Spain.jpg/960px-Cartagena_port_-_Province_Murcia_-_Spain.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Niels Johannes",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartagena%20port%20-%20Province%20Murcia%20-%20Spain.jpg"
+  },
+  "alexandria": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Entrance_to_the_Port_of_Alexandria_03.jpg/960px-Entrance_to_the_Port_of_Alexandria_03.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Marsupium",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance%20to%20the%20Port%20of%20Alexandria%2003.jpg"
+  },
+  "tyre": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg/960px-SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "RomanDeckert",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SubmergedEgyptianHarbour%20TyreSour%20Lebanon%20RomanDeckert04112019.jpg"
+  },
+  "sidon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Port_of_Sidon_19th_Century.jpg/960px-Port_of_Sidon_19th_Century.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Sidon%2019th%20Century.jpg"
+  },
+  "byblos": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Byblos_Libanon_2003.JPG/960px-Byblos_Libanon_2003.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Orient at de.wikipedia",
+    "license": "CC BY-SA 2.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byblos%20Libanon%202003.JPG"
+  },
+  "carthage": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Punic_Ports_%28Ports_Puniques%29_of_Carthage%2C_Tunisia_January_2024_-_2.jpg/960px-Punic_Ports_%28Ports_Puniques%29_of_Carthage%2C_Tunisia_January_2024_-_2.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Sharon Hahn Darlin",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punic%20Ports%20(Ports%20Puniques)%20of%20Carthage%2C%20Tunisia%20January%202024%20-%202.jpg"
+  },
+  "ostia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Ostia_Antica%2C_Rome_%286652982173%29.jpg/960px-Ostia_Antica%2C_Rome_%286652982173%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Larry from Charlottetown, PEI, Canada",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostia%20Antica%2C%20Rome%20(6652982173).jpg"
+  },
+  "puteoli": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Puteoli_in_the_19th_century.png/960px-Puteoli_in_the_19th_century.png",
+    "source": "Wikimedia Commons",
+    "author": "William Henry Prior",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puteoli%20in%20the%2019th%20century.png"
+  },
+  "caesarea-maritima": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Caesarea_Maritima_P1080512.JPG/960px-Caesarea_Maritima_P1080512.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Deror Avi",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesarea%20Maritima%20P1080512.JPG"
+  },
+  "berenice": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baranis.jpg",
+    "source": "Wikimedia Commons",
+    "author": "US Government, damit frei verfuegbar",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baranis.jpg"
+  },
+  "myos-hormos": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/C%2BB-Egypt-Map4-EgyptInDetail.JPG/960px-C%2BB-Egypt-Map4-EgyptInDetail.JPG",
+    "source": "Wikimedia Commons",
+    "author": "no idea - see source",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%2BB-Egypt-Map4-EgyptInDetail.JPG"
+  },
+  "leptis-magna": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Leptisanneau.jpg/960px-Leptisanneau.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Artreve",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptisanneau.jpg"
+  },
+  "ephesus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/The_Great_Theatre_of_Ephesus%2C_Ephesus_Archaeological_Site%2C_Selcuk%2C_Turkiye_%2853526529400%29.jpg/960px-The_Great_Theatre_of_Ephesus%2C_Ephesus_Archaeological_Site%2C_Selcuk%2C_Turkiye_%2853526529400%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20Great%20Theatre%20of%20Ephesus%2C%20Ephesus%20Archaeological%20Site%2C%20Selcuk%2C%20Turkiye%20(53526529400).jpg"
+  },
+  "rhodes": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Overtourism_in_the_Port_of_Rhodes%2C_Greece%2C_2024.jpg/960px-Overtourism_in_the_Port_of_Rhodes%2C_Greece%2C_2024.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overtourism%20in%20the%20Port%20of%20Rhodes%2C%20Greece%2C%202024.jpg"
+  },
+  "delos": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/20100706_Terrace_of_the_Lions_Delos_Cyclades_Greece.jpg/960px-20100706_Terrace_of_the_Lions_Delos_Cyclades_Greece.jpg",
+    "source": "Wikimedia Commons",
+    "author": "User:Ggia",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20100706%20Terrace%20of%20the%20Lions%20Delos%20Cyclades%20Greece.jpg"
+  },
+  "syracuse": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/NRP_D._Francisco_de_Almeida_%28F334%29._Syracuse_port._Sicily%2C_Italy.jpg/960px-NRP_D._Francisco_de_Almeida_%28F334%29._Syracuse_port._Sicily%2C_Italy.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NRP%20D.%20Francisco%20de%20Almeida%20(F334).%20Syracuse%20port.%20Sicily%2C%20Italy.jpg"
+  },
+  "massalia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Le_Pharo_Matinal.jpg/960px-Le_Pharo_Matinal.jpg",
+    "source": "Wikimedia Commons",
+    "author": "LaloMassalia",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le%20Pharo%20Matinal.jpg"
+  },
+  "gades": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Nelson_at_Cadiz.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Richard Westall",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%20at%20Cadiz.jpg"
+  },
+  "muziris": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Christianity_Comes_to_Kerala_%2814323376171%29_%28cropped%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Koshy Koshy from Faridabad, Haryana, India",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christianity%20Comes%20to%20Kerala%20(14323376171)%20(cropped).jpg"
+  },
+  "arikamedu": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Map_of_all_territories_administered_by_Rome.png/960px-Map_of_all_territories_administered_by_Rome.png",
+    "source": "Wikimedia Commons",
+    "author": "OttavianoLolnoob / Lolnoob the mapper",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map%20of%20all%20territories%20administered%20by%20Rome.png"
+  },
+  "canopus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Nyk_Canopus%2C_at_the_Amazone_harbour%2C_Port_of_Rotterdam%2C_Holland_14-Jan-2006.jpg/960px-Nyk_Canopus%2C_at_the_Amazone_harbour%2C_Port_of_Rotterdam%2C_Holland_14-Jan-2006.jpg",
+    "source": "Wikimedia Commons",
+    "author": "AlfvanBeem",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyk%20Canopus%2C%20at%20the%20Amazone%20harbour%2C%20Port%20of%20Rotterdam%2C%20Holland%2014-Jan-2006.jpg"
+  },
+  "thapsus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Verbascum_thapsus_Mann.jpg/960px-Verbascum_thapsus_Mann.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Johann Gottlieb Mann, digitized by Loyola University New Orleans",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Verbascum%20thapsus%20Mann.jpg"
+  },
+  "cyrene": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/%D9%85%D9%88%D9%82%D8%B9_%D8%B5%D8%A8%D8%B1%D8%A7%D8%AA%D8%A9_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A_%2898416%29.jpg/960px-%D9%85%D9%88%D9%82%D8%B9_%D8%B5%D8%A8%D8%B1%D8%A7%D8%AA%D8%A9_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A_%2898416%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "رامز ليفل الوحش",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%88%D9%82%D8%B9%20%D8%B5%D8%A8%D8%B1%D8%A7%D8%AA%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%20(98416).jpg"
+  },
+  "venice": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ponte_strallato_di_Marghera_%289716642125%29.jpg/960px-Ponte_strallato_di_Marghera_%289716642125%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Piero Teardo from Barcelona",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponte%20strallato%20di%20Marghera%20(9716642125).jpg"
+  },
+  "genoa-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Ferry_GNV-BLU_8416308_Genoa_Sep23_A7C_06644.jpg/960px-Ferry_GNV-BLU_8416308_Genoa_Sep23_A7C_06644.jpg",
+    "source": "Wikimedia Commons",
+    "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferry%20GNV-BLU%208416308%20Genoa%20Sep23%20A7C%2006644.jpg"
+  },
+  "constantinople": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Istanbul_Bosphorus_Cruise_ship_Ruby_Princess_IMG_7920_1920.jpg/960px-Istanbul_Bosphorus_Cruise_ship_Ruby_Princess_IMG_7920_1920.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Istanbul%20Bosphorus%20Cruise%20ship%20Ruby%20Princess%20IMG%207920%201920.jpg"
+  },
+  "aden": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Port_Of_Aden.jpg",
+    "source": "Wikimedia Commons",
+    "author": "MTO2012",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Of%20Aden.jpg"
+  },
+  "malacca": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MKZnewterminalentrance.JPG/960px-MKZnewterminalentrance.JPG",
+    "source": "Wikimedia Commons",
+    "author": "BaronVonchesto",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MKZnewterminalentrance.JPG"
+  },
+  "quanzhou": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Quanzhou_NASA_ID_iss066e158512.jpg/960px-Quanzhou_NASA_ID_iss066e158512.jpg",
+    "source": "Wikimedia Commons",
+    "author": "United States National Aeronautics and Space Administration",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quanzhou%20NASA%20ID%20iss066e158512.jpg"
+  },
+  "hangzhou-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Hangzhou_Xiaoshan_Airport_%287719450282%29.jpg/960px-Hangzhou_Xiaoshan_Airport_%287719450282%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "jo.sau",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou%20Xiaoshan%20Airport%20(7719450282).jpg"
+  },
+  "guangzhou-medieval": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Huangpu_Military_Academy%2C_Guangzhou_%285929335166%29.jpg/960px-Huangpu_Military_Academy%2C_Guangzhou_%285929335166%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Eduardo M. C.",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huangpu%20Military%20Academy%2C%20Guangzhou%20(5929335166).jpg"
+  },
+  "hormuz": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/HORMOZ_ISLAND.jpg/960px-HORMOZ_ISLAND.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Mimnoon7",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HORMOZ%20ISLAND.jpg"
+  },
+  "kilwa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Kilwa_Kisiwani_-_Ca._1572_view_of_Aden_and_3_other_ports_%28cropped%29.jpg/960px-Kilwa_Kisiwani_-_Ca._1572_view_of_Aden_and_3_other_ports_%28cropped%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Georg Braun / Frans Hogenberg",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kilwa%20Kisiwani%20-%20Ca.%201572%20view%20of%20Aden%20and%203%20other%20ports%20(cropped).jpg"
+  },
+  "zanzibar": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Zanzibar_port.jpg/960px-Zanzibar_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Muhdhar",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zanzibar%20port.jpg"
+  },
+  "mogadishu": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mogadishu_Sea_Port.jpg/960px-Mogadishu_Sea_Port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Atmis Somalia",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mogadishu%20Sea%20Port.jpg"
+  },
+  "palembang": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sultan_Mahmud_Badaruddin_Airport_Front.jpg/960px-Sultan_Mahmud_Badaruddin_Airport_Front.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Juxlos",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan%20Mahmud%20Badaruddin%20Airport%20Front.jpg"
+  },
+  "calicut": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Durga_temple_in_SM_street%2C_Kozhikode.jpg/960px-Durga_temple_in_SM_street%2C_Kozhikode.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Manukrishnan80",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durga%20temple%20in%20SM%20street%2C%20Kozhikode.jpg"
+  },
+  "cambay": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gulf_of_Cambay_A_closer_look_from_a_map_by_Bellin%2C_1752.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Bellin",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulf%20of%20Cambay%20A%20closer%20look%20from%20a%20map%20by%20Bellin%2C%201752.jpg"
+  },
+  "surat": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Surat_International_Airport.jpg/960px-Surat_International_Airport.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Phantom6599",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surat%20International%20Airport.jpg"
+  },
+  "muscat-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_01.jpg/960px-Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_01.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial%20view%20of%20Muscat%20International%20Airport%20(Ank%20Kunar%2C%20Infosys%20Limited)%2001.jpg"
+  },
+  "bruges": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Logo-Port_of_Antwerp_Bruges.png/960px-Logo-Port_of_Antwerp_Bruges.png",
+    "source": "Wikimedia Commons",
+    "author": "Port of Antwerp-Bruges",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logo-Port%20of%20Antwerp%20Bruges.png"
+  },
+  "lubeck": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/L%C3%BCbeck%2C_Segelschiff_-Lisa_von_L%C3%BCbeck-_und_Kr%C3%A4ne_--_2017_--_0527.jpg/960px-L%C3%BCbeck%2C_Segelschiff_-Lisa_von_L%C3%BCbeck-_und_Kr%C3%A4ne_--_2017_--_0527.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck%2C%20Segelschiff%20-Lisa%20von%20L%C3%BCbeck-%20und%20Kr%C3%A4ne%20--%202017%20--%200527.jpg"
+  },
+  "bergen": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Vista_de_Bergen_desde_la_monta%C3%B1a_Fl%C3%B8yen%2C_Noruega%2C_2019-09-08%2C_DD_48.jpg/960px-Vista_de_Bergen_desde_la_monta%C3%B1a_Fl%C3%B8yen%2C_Noruega%2C_2019-09-08%2C_DD_48.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista%20de%20Bergen%20desde%20la%20monta%C3%B1a%20Fl%C3%B8yen%2C%20Noruega%2C%202019-09-08%2C%20DD%2048.jpg"
+  },
+  "novgorod": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Nizhny_Novgorod_International_Airport_%28April_2024%29.jpg/960px-Nizhny_Novgorod_International_Airport_%28April_2024%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Vyacheslav Bukharov",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nizhny%20Novgorod%20International%20Airport%20(April%202024).jpg"
+  },
+  "ceuta": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Puerto_de_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_62.JPG/960px-Puerto_de_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_62.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto%20de%20Ceuta%2C%20Espa%C3%B1a%2C%202015-12-10%2C%20DD%2062.JPG"
+  },
+  "caffa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Feodosiya_port_Bulk_carrier_Era_IMG_3090_1725.jpg/960px-Feodosiya_port_Bulk_carrier_Era_IMG_3090_1725.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feodosiya%20port%20Bulk%20carrier%20Era%20IMG%203090%201725.jpg"
+  },
+  "tana": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/The_works_of_Voltaire_-_a_contemporary_version_%28IA_cu31924088380583%29.pdf/page1-816px-The_works_of_Voltaire_-_a_contemporary_version_%28IA_cu31924088380583%29.pdf.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Voltaire, 1694-1778\nMorley, John, 1838-1923\nSmollett, Tobias George, 1721-1771\nFleming, William F\nLeigh, Oliver Herbrand Gordon",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The%20works%20of%20Voltaire%20-%20a%20contemporary%20version%20(IA%20cu31924088380583).pdf"
+  },
+  "sofala": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Sofala_-_btv1b53264870x_%281_of_2%29.jpg/960px-Sofala_-_btv1b53264870x_%281_of_2%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Bibliothèque nationale de France",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sofala%20-%20btv1b53264870x%20(1%20of%202).jpg"
+  },
+  "malindi": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/View_of_terminal_building_at_Malindi_International_Airport.jpg/960px-View_of_terminal_building_at_Malindi_International_Airport.jpg",
+    "source": "Wikimedia Commons",
+    "author": "KenyanAviation",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View%20of%20terminal%20building%20at%20Malindi%20International%20Airport.jpg"
+  },
+  "barus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Wellington_City_Night.jpg/960px-Wellington_City_Night.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Donovan Govan.",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington%20City%20Night.jpg"
+  },
+  "champa-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/East_Indies_Map_%28India_Southeast_Asia_China%29_1700_Edward_Wells.png/960px-East_Indies_Map_%28India_Southeast_Asia_China%29_1700_Edward_Wells.png",
+    "source": "Wikimedia Commons",
+    "author": "Edward Wells (1667–1727)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East%20Indies%20Map%20(India%20Southeast%20Asia%20China)%201700%20Edward%20Wells.png"
+  },
+  "tunis-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Port_tunis_1890.jpg/960px-Port_tunis_1890.jpg",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20tunis%201890.jpg"
+  },
+  "suez-medieval": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Port_Suez.jpg",
+    "source": "Wikimedia Commons",
+    "author": "heb@Wikimedia Commons (mail)",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Suez.jpg"
+  },
+  "lisbon": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Porto_de_Lisboa_%282%29.jpg/960px-Porto_de_Lisboa_%282%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "No machine-readable author provided. Juntas assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto%20de%20Lisboa%20(2).jpg"
+  },
+  "seville": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Port_de_S%C3%A9ville_310308.JPG/960px-Port_de_S%C3%A9ville_310308.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Grez",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20de%20S%C3%A9ville%20310308.JPG"
+  },
+  "cadiz": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/WESTWIND%2C_en_el_Puerto_de_la_Bah%C3%ADa_de_C%C3%A1diz.jpg/960px-WESTWIND%2C_en_el_Puerto_de_la_Bah%C3%ADa_de_C%C3%A1diz.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Emilio J. Rodríguez Posada",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WESTWIND%2C%20en%20el%20Puerto%20de%20la%20Bah%C3%ADa%20de%20C%C3%A1diz.jpg"
+  },
+  "goa": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Goa-Vasco_03-2016_12_Dabolim_Airport.jpg/960px-Goa-Vasco_03-2016_12_Dabolim_Airport.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goa-Vasco%2003-2016%2012%20Dabolim%20Airport.jpg"
+  },
+  "macau": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/HZMB_Macau_Port_public_buses_alighting_stop_30-08-2024.jpg/960px-HZMB_Macau_Port_public_buses_alighting_stop_30-08-2024.jpg",
+    "source": "Wikimedia Commons",
+    "author": "LN9267",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HZMB%20Macau%20Port%20public%20buses%20alighting%20stop%2030-08-2024.jpg"
+  },
+  "nagasaki-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Nagasaki_City_view_from_Hamahira01s3.jpg/960px-Nagasaki_City_view_from_Hamahira01s3.jpg",
+    "source": "Wikimedia Commons",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagasaki%20City%20view%20from%20Hamahira01s3.jpg"
+  },
+  "batavia": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tableau_de_la_Partie_de_Batavia%2C_ou_s%27est_fait_proprement_le_terrible_Massacre_des_Chinois%2C_le_9_Octob.jpeg/960px-Tableau_de_la_Partie_de_Batavia%2C_ou_s%27est_fait_proprement_le_terrible_Massacre_des_Chinois%2C_le_9_Octob.jpeg",
+    "source": "Wikimedia Commons",
+    "author": "Jakob van der Schley / Adolf van der Laan",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tableau%20de%20la%20Partie%20de%20Batavia%2C%20ou%20s'est%20fait%20proprement%20le%20terrible%20Massacre%20des%20Chinois%2C%20le%209%20Octob.jpeg"
+  },
+  "banten": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Banten_Pictures.jpg/960px-Banten_Pictures.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Tubagus Yudhistira",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banten%20Pictures.jpg"
+  },
+  "portobelo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Portobelo_Ruins_and_bay.jpg/960px-Portobelo_Ruins_and_bay.jpg",
+    "source": "Wikimedia Commons",
+    "author": "en:User:Tedder",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portobelo%20Ruins%20and%20bay.jpg"
+  },
+  "cartagena-indias": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Parque_del_Centenario%2C_Cartagena_05.jpg/960px-Parque_del_Centenario%2C_Cartagena_05.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque%20del%20Centenario%2C%20Cartagena%2005.jpg"
+  },
+  "veracruz": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Veracruz_letters2019.jpg/960px-Veracruz_letters2019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Carlos Valenzuela",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veracruz%20letters2019.jpg"
+  },
+  "bristol": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/14_Port_of_Bristol_docks_in_Avonmouth_aerial_view_with_River_Severn_-_Bristol_UK.jpg/960px-14_Port_of_Bristol_docks_in_Avonmouth_aerial_view_with_River_Severn_-_Bristol_UK.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:14%20Port%20of%20Bristol%20docks%20in%20Avonmouth%20aerial%20view%20with%20River%20Severn%20-%20Bristol%20UK.jpg"
+  },
+  "amsterdam-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Aerial_photograph_of_the_port_of_Amsterdam_in_2017_%283%29.jpg/960px-Aerial_photograph_of_the_port_of_Amsterdam_in_2017_%283%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Olivier Cleynen",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial%20photograph%20of%20the%20port%20of%20Amsterdam%20in%202017%20(3).jpg"
+  },
+  "acapulco": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Acapulco_junio_2025.jpg/960px-Acapulco_junio_2025.jpg",
+    "source": "Wikimedia Commons",
+    "author": "JaRdzR",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acapulco%20junio%202025.jpg"
+  },
+  "havana": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Havana_-_Entrance_to_the_port.jpg/960px-Havana_-_Entrance_to_the_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Carlos Jordi, Havana (publisher)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana%20-%20Entrance%20to%20the%20port.jpg"
+  },
+  "panama-viejo": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Torre_de_Panama_Viejo.jpg/960px-Torre_de_Panama_Viejo.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Editorpana",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre%20de%20Panama%20Viejo.jpg"
+  },
+  "santo-domingo-hist": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1875-port-santo-domingo-Bonilla.png",
+    "source": "Wikimedia Commons",
+    "author": "Alejandro Bonilla",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1875-port-santo-domingo-Bonilla.png"
+  },
+  "nome-de-dieu": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nombre_de_Dios_-_Project_Gutenberg_eText_19396.jpg",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nombre%20de%20Dios%20-%20Project%20Gutenberg%20eText%2019396.jpg"
+  },
+  "liverpool": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Port_of_Liverpool_building_from_a_ferry.jpg/960px-Port_of_Liverpool_building_from_a_ferry.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Rodhullandemu",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Liverpool%20building%20from%20a%20ferry.jpg"
+  },
+  "london-docks": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/London%2C_Hermitage_Community_Moorings_--_2016_--_4771.jpg/960px-London%2C_Hermitage_Community_Moorings_--_2016_--_4771.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:London%2C%20Hermitage%20Community%20Moorings%20--%202016%20--%204771.jpg"
+  },
+  "glasgow": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Port_Glasgow_-_geograph.org.uk_-_337776.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Thomas Nugent",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20Glasgow%20-%20geograph.org.uk%20-%20337776.jpg"
+  },
+  "boston-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Boston_Long_Wharf.JPG/960px-Boston_Long_Wharf.JPG",
+    "source": "Wikimedia Commons",
+    "author": "Chris Wood (User:chris_j_wood).",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston%20Long%20Wharf.JPG"
+  },
+  "philadelphia-docks": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Port_of_philadelphia.jpeg/960px-Port_of_philadelphia.jpeg",
+    "source": "Wikimedia Commons",
+    "author": "20px|link=User:Kcida10|Kcida10  Kcida10 (talk) (Uploads).",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20philadelphia.jpeg"
+  },
+  "baltimore-docks": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Port_of_baltimore_pier.jpeg/960px-Port_of_baltimore_pier.jpeg",
+    "source": "Wikimedia Commons",
+    "author": "US department of agriculture",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20baltimore%20pier.jpeg"
+  },
+  "kobe-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kobe_Port_Tower_and_Maritime_Museum%2C_November_2016.jpg/960px-Kobe_Port_Tower_and_Maritime_Museum%2C_November_2016.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobe%20Port%20Tower%20and%20Maritime%20Museum%2C%20November%202016.jpg"
+  },
+  "bombay-docks": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Thane_Creek_and_Elephanta_Island_03-2016_-_img02_Mumbai_Harbour.jpg/960px-Thane_Creek_and_Elephanta_Island_03-2016_-_img02_Mumbai_Harbour.jpg",
+    "source": "Wikimedia Commons",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thane%20Creek%20and%20Elephanta%20Island%2003-2016%20-%20img02%20Mumbai%20Harbour.jpg"
+  },
+  "calcutta-docks": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Netaji_Subhas_Dock_of_Syama_Prasad_Mookerjee_Port_or_Port_of_Kolkata-1.png/960px-Netaji_Subhas_Dock_of_Syama_Prasad_Mookerjee_Port_or_Port_of_Kolkata-1.png",
+    "source": "Wikimedia Commons",
+    "author": "Syama Prasad Mookerjee Port, Kolkata",
+    "license": "GODL-India",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Netaji%20Subhas%20Dock%20of%20Syama%20Prasad%20Mookerjee%20Port%20or%20Port%20of%20Kolkata-1.png"
+  },
+  "yokohama-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Yokohama_Port_20090119.jpg/960px-Yokohama_Port_20090119.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Volfgang",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama%20Port%2020090119.jpg"
+  },
+  "valparaiso": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Valpara%C3%ADso_port_%2839369228394%29.jpg/960px-Valpara%C3%ADso_port_%2839369228394%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Deensel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valpara%C3%ADso%20port%20(39369228394).jpg"
+  },
+  "marseille-industrial": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Marseille_Vieux_Port_Night.jpg/960px-Marseille_Vieux_Port_Night.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Benh LIEU SONG",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marseille%20Vieux%20Port%20Night.jpg"
+  },
+  "saint-petersburg-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Sea_port_of_SPB.jpg/960px-Sea_port_of_SPB.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Florstein (Telegram:WikiPhoto.Space)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea%20port%20of%20SPB.jpg"
+  },
+  "danzig": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_05.jpg/960px-Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_05.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle%20Dlugie%20Pobrzeze%2C%20Gdansk%2C%20Polonia%2C%202013-05-20%2C%20DD%2005.jpg"
+  },
+  "rotterdam-industrial": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/AIDAperla_in_Rotterdam_-_September_2019.jpg/960px-AIDAperla_in_Rotterdam_-_September_2019.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIDAperla%20in%20Rotterdam%20-%20September%202019.jpg"
+  },
+  "havana-industrial": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Havana_-_Entrance_to_the_port.jpg/960px-Havana_-_Entrance_to_the_port.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Carlos Jordi, Havana (publisher)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana%20-%20Entrance%20to%20the%20port.jpg"
+  },
+  "rio-janeiro-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Rickmers_Antwerp_%28service_entry_2003%29_in_Port_of_Rio_de_Janeiro_%286%29.jpg/960px-Rickmers_Antwerp_%28service_entry_2003%29_in_Port_of_Rio_de_Janeiro_%286%29.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Henrique Freire",
+    "license": "CC BY 2.0 br",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rickmers%20Antwerp%20(service%20entry%202003)%20in%20Port%20of%20Rio%20de%20Janeiro%20(6).jpg"
+  },
+  "buenos-aires-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Puerto_de_Buenos_Aires%2C_Argentina.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY 2.5 ar",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto%20de%20Buenos%20Aires%2C%20Argentina.jpg"
+  },
+  "tangier-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Vue_de_nuit_du_port_de_p%C3%AAche_de_Tanger.jpg/960px-Vue_de_nuit_du_port_de_p%C3%AAche_de_Tanger.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Jobt1962",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vue%20de%20nuit%20du%20port%20de%20p%C3%AAche%20de%20Tanger.jpg"
+  },
+  "algiers-port": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Zorn-In-the-harbour-of-Algiers.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Anders Zorn",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zorn-In-the-harbour-of-Algiers.jpg"
+  },
+  "canton-system": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Exit_A%2C_Nansha_Passenger_Port_Station%2C_Guangzhou_Metro_20240901.jpg/960px-Exit_A%2C_Nansha_Passenger_Port_Station%2C_Guangzhou_Metro_20240901.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Tim Wu",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exit%20A%2C%20Nansha%20Passenger%20Port%20Station%2C%20Guangzhou%20Metro%2020240901.jpg"
+  },
+  "surat-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Surat_International_Airport.jpg/960px-Surat_International_Airport.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Phantom6599",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surat%20International%20Airport.jpg"
+  },
+  "cape-town-historical": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Cape_Town_%28ZA%29%2C_Waterfront%2C_Kran_--_2024_--_2907.jpg/960px-Cape_Town_%28ZA%29%2C_Waterfront%2C_Kran_--_2024_--_2907.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape%20Town%20(ZA)%2C%20Waterfront%2C%20Kran%20--%202024%20--%202907.jpg"
+  },
+  "cork": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Port_of_Cork%2C_view_from_the_east_into_the_city.jpg/960px-Port_of_Cork%2C_view_from_the_east_into_the_city.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Podstawko",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Cork%2C%20view%20from%20the%20east%20into%20the%20city.jpg"
+  },
+  "halifax": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/PSA_Atlantic_Hub%2C_Port_of_Halifax%2C_Nova_Scotia.jpg/960px-PSA_Atlantic_Hub%2C_Port_of_Halifax%2C_Nova_Scotia.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PSA%20Atlantic%20Hub%2C%20Port%20of%20Halifax%2C%20Nova%20Scotia.jpg"
+  },
+  "nantes": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Belem_in_the_port_of_Nantes.jpg/960px-Belem_in_the_port_of_Nantes.jpg",
+    "source": "Wikimedia Commons",
+    "author": "John Samuel",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belem%20in%20the%20port%20of%20Nantes.jpg"
+  },
+  "bordeaux": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Louis-Eug%C3%A8ne_Boudin_-_The_Port_of_Bordeaux_-_NG_1072_-_National_Galleries_of_Scotland.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Eugène Louis Boudin",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis-Eug%C3%A8ne%20Boudin%20-%20The%20Port%20of%20Bordeaux%20-%20NG%201072%20-%20National%20Galleries%20of%20Scotland.jpg"
+  },
+  "danzig-medieval": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Port_of_Gda%C5%84sk-20070402-RM-074628.jpg/960px-Port_of_Gda%C5%84sk-20070402-RM-074628.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port%20of%20Gda%C5%84sk-20070402-RM-074628.jpg"
+  },
+  "fuzhou-treaty": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Fuzhou-location-MAP-in-Fujian-Province-China.jpg/960px-Fuzhou-location-MAP-in-Fujian-Province-China.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Dagvidur",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuzhou-location-MAP-in-Fujian-Province-China.jpg"
+  },
+  "ningbo-treaty": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ningbo_South_Business_District_24-09-2018.jpg/960px-Ningbo_South_Business_District_24-09-2018.jpg",
+    "source": "Wikimedia Commons",
+    "author": "Milkomède",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ningbo%20South%20Business%20District%2024-09-2018.jpg"
+  }
+}

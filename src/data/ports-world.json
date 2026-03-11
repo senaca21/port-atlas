@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "shanghai",
+    "name_en": "Port of Shanghai",
+    "name_zh": "上海港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 31.2304,
+    "longitude": 121.4737,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #1 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 1,
+    "throughput_mteu": 51.506
+  },
+  {
+    "id": "singapore",
+    "name_en": "Port of Singapore",
+    "name_zh": "新加坡港",
+    "name_zh_type": "official",
+    "country": "Singapore",
+    "latitude": 1.2644,
+    "longitude": 103.824,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #2 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 2,
+    "throughput_mteu": 41.124
+  },
+  {
+    "id": "ningbo-zhoushan",
+    "name_en": "Port of Ningbo-Zhoushan",
+    "name_zh": "宁波舟山港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 29.8683,
+    "longitude": 121.544,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #3 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 3,
+    "throughput_mteu": 39.308
+  },
+  {
+    "id": "shenzhen",
+    "name_en": "Port of Shenzhen",
+    "name_zh": "深圳港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 22.5431,
+    "longitude": 114.0579,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #4 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 4,
+    "throughput_mteu": 33.38
+  },
+  {
+    "id": "qingdao",
+    "name_en": "Port of Qingdao",
+    "name_zh": "青岛港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 36.0671,
+    "longitude": 120.3826,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #5 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 5,
+    "throughput_mteu": 30.87
+  },
+  {
+    "id": "guangzhou",
+    "name_en": "Port of Guangzhou",
+    "name_zh": "广州港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 23.1291,
+    "longitude": 113.2644,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #6 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 6,
+    "throughput_mteu": 26.07
+  },
+  {
+    "id": "busan",
+    "name_en": "Port of Busan",
+    "name_zh": "釜山港",
+    "name_zh_type": "official",
+    "country": "South Korea",
+    "latitude": 35.1028,
+    "longitude": 129.0403,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #7 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 7,
+    "throughput_mteu": 24.402
+  },
+  {
+    "id": "tianjin",
+    "name_en": "Port of Tianjin",
+    "name_zh": "天津港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 38.9917,
+    "longitude": 117.8004,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #8 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 8,
+    "throughput_mteu": 23.29
+  },
+  {
+    "id": "dubai-jebel-ali",
+    "name_en": "Jebel Ali Port (Dubai)",
+    "name_zh": "杰贝阿里港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "United Arab Emirates",
+    "latitude": 25.0142,
+    "longitude": 55.0644,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #9 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 9,
+    "throughput_mteu": 15.536
+  },
+  {
+    "id": "port-klang",
+    "name_en": "Port Klang",
+    "name_zh": "巴生港",
+    "name_zh_type": "official",
+    "country": "Malaysia",
+    "latitude": 3.0019,
+    "longitude": 101.3926,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #10 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 10,
+    "throughput_mteu": 14.645
+  },
+  {
+    "id": "rotterdam",
+    "name_en": "Port of Rotterdam",
+    "name_zh": "鹿特丹港",
+    "name_zh_type": "official",
+    "country": "Netherlands",
+    "latitude": 51.9225,
+    "longitude": 4.4792,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #11 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 11,
+    "throughput_mteu": 13.82
+  },
+  {
+    "id": "hong-kong",
+    "name_en": "Port of Hong Kong",
+    "name_zh": "香港港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 22.3193,
+    "longitude": 114.1694,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #12 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 12,
+    "throughput_mteu": 13.668
+  },
+  {
+    "id": "antwerp",
+    "name_en": "Port of Antwerp-Bruges",
+    "name_zh": "安特卫普港",
+    "name_zh_type": "official",
+    "country": "Belgium",
+    "latitude": 51.2213,
+    "longitude": 4.4051,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #13 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 13,
+    "throughput_mteu": 13.532
+  },
+  {
+    "id": "xiamen",
+    "name_en": "Port of Xiamen",
+    "name_zh": "厦门港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 24.4798,
+    "longitude": 118.0894,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #14 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 14,
+    "throughput_mteu": 12.255
+  },
+  {
+    "id": "tanjung-pelepas",
+    "name_en": "Port of Tanjung Pelepas",
+    "name_zh": "丹戎帕拉帕斯港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Malaysia",
+    "latitude": 1.3667,
+    "longitude": 103.55,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #15 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 15,
+    "throughput_mteu": 12.253
+  },
+  {
+    "id": "los-angeles",
+    "name_en": "Port of Los Angeles",
+    "name_zh": "洛杉矶港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 33.7544,
+    "longitude": -118.2711,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #16 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 16,
+    "throughput_mteu": 10.297
+  },
+  {
+    "id": "tanger-med",
+    "name_en": "Tanger-Med",
+    "name_zh": "丹吉尔地中海港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Morocco",
+    "latitude": 35.8933,
+    "longitude": -5.5167,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #17 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 17,
+    "throughput_mteu": 10.241
+  },
+  {
+    "id": "taicang",
+    "name_en": "Port of Taicang (Suzhou)",
+    "name_zh": "太仓港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 31.5654,
+    "longitude": 121.2136,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #18 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 18,
+    "throughput_mteu": 9.67
+  },
+  {
+    "id": "long-beach",
+    "name_en": "Port of Long Beach",
+    "name_zh": "长滩港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 33.7544,
+    "longitude": -118.2169,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #19 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 19,
+    "throughput_mteu": 9.65
+  },
+  {
+    "id": "laem-chabang",
+    "name_en": "Port of Laem Chabang",
+    "name_zh": "林查班港",
+    "name_zh_type": "official",
+    "country": "Thailand",
+    "latitude": 13.0833,
+    "longitude": 100.8833,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #20 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 20,
+    "throughput_mteu": 9.555
+  },
+  {
+    "id": "kaohsiung",
+    "name_en": "Port of Kaohsiung",
+    "name_zh": "高雄港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 22.6163,
+    "longitude": 120.2673,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #21 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 21,
+    "throughput_mteu": 9.228
+  },
+  {
+    "id": "ho-chi-minh",
+    "name_en": "Port of Ho Chi Minh City (Saigon)",
+    "name_zh": "胡志明市港",
+    "name_zh_type": "official",
+    "country": "Vietnam",
+    "latitude": 10.7674,
+    "longitude": 106.7017,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #22 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 22,
+    "throughput_mteu": 9.158
+  },
+  {
+    "id": "beibu-gulf",
+    "name_en": "Port of Beibu Gulf (Qinzhou)",
+    "name_zh": "北部湾港（钦州）",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 21.9517,
+    "longitude": 108.6381,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #23 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 23,
+    "throughput_mteu": 9.02
+  },
+  {
+    "id": "new-york-new-jersey",
+    "name_en": "Port of New York and New Jersey",
+    "name_zh": "纽约新泽西港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 40.6829,
+    "longitude": -74.1514,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #24 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 24,
+    "throughput_mteu": 8.698
+  },
+  {
+    "id": "mundra",
+    "name_en": "Mundra Port",
+    "name_zh": "蒙德拉港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 22.75,
+    "longitude": 69.7167,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #25 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 25,
+    "throughput_mteu": 8.217
+  },
+  {
+    "id": "tanjung-priok",
+    "name_en": "Port of Tanjung Priok (Jakarta)",
+    "name_zh": "丹戎不碌港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": -6.1025,
+    "longitude": 106.8778,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #26 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 26,
+    "throughput_mteu": 7.827
+  },
+  {
+    "id": "hamburg",
+    "name_en": "Port of Hamburg",
+    "name_zh": "汉堡港",
+    "name_zh_type": "official",
+    "country": "Germany",
+    "latitude": 53.5438,
+    "longitude": 9.9916,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #27 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 27,
+    "throughput_mteu": 7.8
+  },
+  {
+    "id": "colombo",
+    "name_en": "Port of Colombo",
+    "name_zh": "科伦坡港",
+    "name_zh_type": "official",
+    "country": "Sri Lanka",
+    "latitude": 6.9344,
+    "longitude": 79.8428,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #28 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 28,
+    "throughput_mteu": 7.78
+  },
+  {
+    "id": "hai-phong",
+    "name_en": "Port of Hai Phong",
+    "name_zh": "海防港",
+    "name_zh_type": "official",
+    "country": "Vietnam",
+    "latitude": 20.8651,
+    "longitude": 106.6838,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #29 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 29,
+    "throughput_mteu": 7.151
+  },
+  {
+    "id": "cai-mep",
+    "name_en": "Cai Mep-Thi Vai (Vung Tau)",
+    "name_zh": "盖梅-氏威港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Vietnam",
+    "latitude": 10.5333,
+    "longitude": 106.7333,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #30 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 30,
+    "throughput_mteu": 7.083
+  },
+  {
+    "id": "jawaharlal-nehru",
+    "name_en": "Jawaharlal Nehru Port (Mumbai)",
+    "name_zh": "贾瓦哈拉尔·尼赫鲁港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 18.95,
+    "longitude": 72.9333,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #31 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 31,
+    "throughput_mteu": 7.053
+  },
+  {
+    "id": "rizhao",
+    "name_en": "Port of Rizhao",
+    "name_zh": "日照港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 35.4164,
+    "longitude": 119.5331,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #32 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 32,
+    "throughput_mteu": 6.71
+  },
+  {
+    "id": "lianyungang",
+    "name_en": "Port of Lianyungang",
+    "name_zh": "连云港港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 34.7525,
+    "longitude": 119.4364,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #33 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 33,
+    "throughput_mteu": 6.691
+  },
+  {
+    "id": "yingkou",
+    "name_en": "Port of Yingkou",
+    "name_zh": "营口港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 40.6653,
+    "longitude": 122.2297,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #34 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 34,
+    "throughput_mteu": 5.56
+  },
+  {
+    "id": "savannah",
+    "name_en": "Port of Savannah",
+    "name_zh": "萨凡纳港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 32.0809,
+    "longitude": -81.0912,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #35 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 35,
+    "throughput_mteu": 5.546
+  },
+  {
+    "id": "jeddah",
+    "name_en": "Port of Jeddah",
+    "name_zh": "吉达港",
+    "name_zh_type": "official",
+    "country": "Saudi Arabia",
+    "latitude": 21.4858,
+    "longitude": 39.1925,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #36 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 36,
+    "throughput_mteu": 5.586
+  },
+  {
+    "id": "manila",
+    "name_en": "Port of Manila",
+    "name_zh": "马尼拉港",
+    "name_zh_type": "official",
+    "country": "Philippines",
+    "latitude": 14.5833,
+    "longitude": 120.9667,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #37 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 37,
+    "throughput_mteu": 5.503
+  },
+  {
+    "id": "santos",
+    "name_en": "Port of Santos",
+    "name_zh": "桑托斯港",
+    "name_zh_type": "official",
+    "country": "Brazil",
+    "latitude": -23.9608,
+    "longitude": -46.3331,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #38 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 38,
+    "throughput_mteu": 5.485
+  },
+  {
+    "id": "valencia",
+    "name_en": "Port of Valencia",
+    "name_zh": "瓦伦西亚港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 39.4556,
+    "longitude": -0.3253,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #39 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 39,
+    "throughput_mteu": 5.476
+  },
+  {
+    "id": "abu-dhabi",
+    "name_en": "Khalifa Port (Abu Dhabi)",
+    "name_zh": "哈利法港",
+    "name_zh_type": "official",
+    "country": "United Arab Emirates",
+    "latitude": 24.8333,
+    "longitude": 54.6167,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #40 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 40,
+    "throughput_mteu": 5.421
+  },
+  {
+    "id": "dalian",
+    "name_en": "Port of Dalian",
+    "name_zh": "大连港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 38.9142,
+    "longitude": 121.6022,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #41 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 41,
+    "throughput_mteu": 5.4
+  },
+  {
+    "id": "colon",
+    "name_en": "Port of Colón",
+    "name_zh": "科隆港",
+    "name_zh_type": "official",
+    "country": "Panama",
+    "latitude": 9.3592,
+    "longitude": -79.9014,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #42 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 42,
+    "throughput_mteu": 5.395
+  },
+  {
+    "id": "yantai",
+    "name_en": "Port of Yantai",
+    "name_zh": "烟台港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 37.5485,
+    "longitude": 121.3956,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #43 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 43,
+    "throughput_mteu": 5.09
+  },
+  {
+    "id": "piraeus",
+    "name_en": "Port of Piraeus",
+    "name_zh": "比雷埃夫斯港",
+    "name_zh_type": "official",
+    "country": "Greece",
+    "latitude": 37.9439,
+    "longitude": 23.6469,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #44 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 44,
+    "throughput_mteu": 4.792
+  },
+  {
+    "id": "algeciras",
+    "name_en": "Port of Algeciras",
+    "name_zh": "阿尔赫西拉斯港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 36.1275,
+    "longitude": -5.4531,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #45 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 45,
+    "throughput_mteu": 4.713
+  },
+  {
+    "id": "tokyo",
+    "name_en": "Port of Tokyo",
+    "name_zh": "东京港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #46 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 46,
+    "throughput_mteu": 4.701
+  },
+  {
+    "id": "bremen",
+    "name_en": "Ports of Bremen/Bremerhaven",
+    "name_zh": "不来梅/不来梅哈芬港",
+    "name_zh_type": "official",
+    "country": "Germany",
+    "latitude": 53.5438,
+    "longitude": 8.5806,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #47 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 47,
+    "throughput_mteu": 4.445
+  },
+  {
+    "id": "port-said",
+    "name_en": "Port Said",
+    "name_zh": "塞得港",
+    "name_zh_type": "official",
+    "country": "Egypt",
+    "latitude": 31.2653,
+    "longitude": 32.3019,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #48 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 48,
+    "throughput_mteu": 4.438
+  },
+  {
+    "id": "tanjung-perak",
+    "name_en": "Port of Tanjung Perak (Surabaya)",
+    "name_zh": "丹戎佩拉港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": -7.2056,
+    "longitude": 112.7367,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #49 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 49,
+    "throughput_mteu": 4.3
+  },
+  {
+    "id": "houston",
+    "name_en": "Port of Houston",
+    "name_zh": "休斯顿港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 29.7328,
+    "longitude": -95.0242,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #50 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 50,
+    "throughput_mteu": 4.14
+  },
+  {
+    "id": "dongguan",
+    "name_en": "Port of Dongguan",
+    "name_zh": "东莞港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 22.9932,
+    "longitude": 113.7634,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #51 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 51,
+    "throughput_mteu": 4.018
+  },
+  {
+    "id": "balboa",
+    "name_en": "Port of Balboa",
+    "name_zh": "巴尔博亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Panama",
+    "latitude": 8.9667,
+    "longitude": -79.5667,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #52 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 52,
+    "throughput_mteu": 4.014
+  },
+  {
+    "id": "gioia-tauro",
+    "name_en": "Port of Gioia Tauro",
+    "name_zh": "焦亚陶罗港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Italy",
+    "latitude": 38.4333,
+    "longitude": 15.9,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #53 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 53,
+    "throughput_mteu": 3.941
+  },
+  {
+    "id": "salalah",
+    "name_en": "Port of Salalah",
+    "name_zh": "塞拉莱港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Oman",
+    "latitude": 16.9333,
+    "longitude": 54.0167,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #54 by TEU.",
+    "source": "Lloyd's List Top 100 / Wikipedia; 2024",
+    "rank_modern": 54,
+    "throughput_mteu": 3.79
+  },
+  {
+    "id": "felixstowe",
+    "name_en": "Port of Felixstowe",
+    "name_zh": "费利克斯托港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "United Kingdom",
+    "latitude": 51.9619,
+    "longitude": 1.3511,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #55 by TEU.",
+    "source": "Lloyd's List Top 100 / UNCTAD; 2023",
+    "rank_modern": 55,
+    "throughput_mteu": 3.7
+  },
+  {
+    "id": "vancouver",
+    "name_en": "Port of Vancouver",
+    "name_zh": "温哥华港",
+    "name_zh_type": "official",
+    "country": "Canada",
+    "latitude": 49.2827,
+    "longitude": -123.1207,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #56 by TEU.",
+    "source": "Lloyd's List Top 100 / BTS; 2023",
+    "rank_modern": 56,
+    "throughput_mteu": 3.56
+  },
+  {
+    "id": "virginia",
+    "name_en": "Port of Virginia (Norfolk)",
+    "name_zh": "弗吉尼亚港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 36.8468,
+    "longitude": -76.2852,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #57 by TEU.",
+    "source": "Lloyd's List Top 100 / BTS; 2023",
+    "rank_modern": 57,
+    "throughput_mteu": 3.7
+  },
+  {
+    "id": "seattle-tacoma",
+    "name_en": "Northwest Seaport Alliance (Seattle-Tacoma)",
+    "name_zh": "西雅图-塔科马港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 47.2551,
+    "longitude": -122.4207,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #58 by TEU.",
+    "source": "Lloyd's List Top 100 / BTS; 2023",
+    "rank_modern": 58,
+    "throughput_mteu": 3.38
+  },
+  {
+    "id": "barcelona",
+    "name_en": "Port of Barcelona",
+    "name_zh": "巴塞罗那港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 41.3557,
+    "longitude": 2.1598,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #59 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 59,
+    "throughput_mteu": 3
+  },
+  {
+    "id": "incheon",
+    "name_en": "Port of Incheon",
+    "name_zh": "仁川港",
+    "name_zh_type": "official",
+    "country": "South Korea",
+    "latitude": 37.4563,
+    "longitude": 126.5873,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #60 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 60,
+    "throughput_mteu": 3.2
+  },
+  {
+    "id": "osaka",
+    "name_en": "Port of Osaka",
+    "name_zh": "大阪港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 34.6619,
+    "longitude": 135.4331,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #61 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 61,
+    "throughput_mteu": 2.8
+  },
+  {
+    "id": "nagoya",
+    "name_en": "Port of Nagoya",
+    "name_zh": "名古屋港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 35.0819,
+    "longitude": 136.8811,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #62 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 62,
+    "throughput_mteu": 2.7
+  },
+  {
+    "id": "yokohama",
+    "name_en": "Port of Yokohama",
+    "name_zh": "横滨港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 35.4437,
+    "longitude": 139.638,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #63 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 63,
+    "throughput_mteu": 2.6
+  },
+  {
+    "id": "le-havre",
+    "name_en": "Port of Le Havre",
+    "name_zh": "勒阿弗尔港",
+    "name_zh_type": "official",
+    "country": "France",
+    "latitude": 49.4944,
+    "longitude": 0.1079,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #64 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 64,
+    "throughput_mteu": 2.9
+  },
+  {
+    "id": "zeebrugge",
+    "name_en": "Port of Zeebrugge",
+    "name_zh": "泽布吕赫港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Belgium",
+    "latitude": 51.3331,
+    "longitude": 3.2139,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #65 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 65,
+    "throughput_mteu": 2.5
+  },
+  {
+    "id": "genoa",
+    "name_en": "Port of Genoa",
+    "name_zh": "热那亚港",
+    "name_zh_type": "official",
+    "country": "Italy",
+    "latitude": 44.4056,
+    "longitude": 8.9463,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #66 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 66,
+    "throughput_mteu": 2.6
+  },
+  {
+    "id": "durban",
+    "name_en": "Port of Durban",
+    "name_zh": "德班港",
+    "name_zh_type": "official",
+    "country": "South Africa",
+    "latitude": -29.8587,
+    "longitude": 31.0218,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #67 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 67,
+    "throughput_mteu": 2.6
+  },
+  {
+    "id": "melbourne",
+    "name_en": "Port of Melbourne",
+    "name_zh": "墨尔本港",
+    "name_zh_type": "official",
+    "country": "Australia",
+    "latitude": -37.8409,
+    "longitude": 144.9465,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #68 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 68,
+    "throughput_mteu": 3
+  },
+  {
+    "id": "sydney",
+    "name_en": "Port of Sydney (Botany)",
+    "name_zh": "悉尼港",
+    "name_zh_type": "official",
+    "country": "Australia",
+    "latitude": -33.9461,
+    "longitude": 151.2044,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #69 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 69,
+    "throughput_mteu": 2.5
+  },
+  {
+    "id": "oakland",
+    "name_en": "Port of Oakland",
+    "name_zh": "奥克兰港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 37.7954,
+    "longitude": -122.2808,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #70 by TEU.",
+    "source": "Lloyd's List Top 100 / BTS; 2023",
+    "rank_modern": 70,
+    "throughput_mteu": 2.5
+  },
+  {
+    "id": "charleston",
+    "name_en": "Port of Charleston",
+    "name_zh": "查尔斯顿港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 32.7876,
+    "longitude": -79.9403,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #71 by TEU.",
+    "source": "Lloyd's List Top 100 / BTS; 2023",
+    "rank_modern": 71,
+    "throughput_mteu": 2.9
+  },
+  {
+    "id": "gdansk",
+    "name_en": "Port of Gdańsk",
+    "name_zh": "格但斯克港",
+    "name_zh_type": "official",
+    "country": "Poland",
+    "latitude": 54.352,
+    "longitude": 18.6466,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #72 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 72,
+    "throughput_mteu": 2
+  },
+  {
+    "id": "montreal",
+    "name_en": "Port of Montreal",
+    "name_zh": "蒙特利尔港",
+    "name_zh_type": "official",
+    "country": "Canada",
+    "latitude": 45.5017,
+    "longitude": -73.5673,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #73 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 73,
+    "throughput_mteu": 1.8
+  },
+  {
+    "id": "gothenburg",
+    "name_en": "Port of Gothenburg",
+    "name_zh": "哥德堡港",
+    "name_zh_type": "official",
+    "country": "Sweden",
+    "latitude": 57.7089,
+    "longitude": 11.9746,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #74 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 74,
+    "throughput_mteu": 0.9
+  },
+  {
+    "id": "fos-marseille",
+    "name_en": "Port of Fos-sur-Mer (Marseille)",
+    "name_zh": "福斯港",
+    "name_zh_type": "official",
+    "country": "France",
+    "latitude": 43.4386,
+    "longitude": 4.8256,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #75 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 75,
+    "throughput_mteu": 1.2
+  },
+  {
+    "id": "las-palmas",
+    "name_en": "Port of Las Palmas",
+    "name_zh": "拉斯帕尔马斯港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 28.1248,
+    "longitude": -15.43,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #76 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 76,
+    "throughput_mteu": 1.2
+  },
+  {
+    "id": "damietta",
+    "name_en": "Port of Damietta",
+    "name_zh": "杜姆亚特港",
+    "name_zh_type": "official",
+    "country": "Egypt",
+    "latitude": 31.4167,
+    "longitude": 31.8167,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #77 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 77,
+    "throughput_mteu": 1
+  },
+  {
+    "id": "cape-town",
+    "name_en": "Port of Cape Town",
+    "name_zh": "开普敦港",
+    "name_zh_type": "official",
+    "country": "South Africa",
+    "latitude": -33.9249,
+    "longitude": 18.4241,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #78 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 78,
+    "throughput_mteu": 0.5
+  },
+  {
+    "id": "mombasa",
+    "name_en": "Port of Mombasa",
+    "name_zh": "蒙巴萨港",
+    "name_zh_type": "official",
+    "country": "Kenya",
+    "latitude": -4.0437,
+    "longitude": 39.6682,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #79 by TEU.",
+    "source": "Lloyd's List Top 100 / UNCTAD; 2023",
+    "rank_modern": 79,
+    "throughput_mteu": 1.4
+  },
+  {
+    "id": "dar-es-salaam",
+    "name_en": "Port of Dar es Salaam",
+    "name_zh": "达累斯萨拉姆港",
+    "name_zh_type": "official",
+    "country": "Tanzania",
+    "latitude": -6.7924,
+    "longitude": 39.2083,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #80 by TEU.",
+    "source": "Lloyd's List Top 100 / UNCTAD; 2023",
+    "rank_modern": 80,
+    "throughput_mteu": 0.8
+  },
+  {
+    "id": "chennai",
+    "name_en": "Port of Chennai",
+    "name_zh": "金奈港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #81 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 81,
+    "throughput_mteu": 1.6
+  },
+  {
+    "id": "visakhapatnam",
+    "name_en": "Port of Visakhapatnam",
+    "name_zh": "维沙卡帕特南港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 17.6868,
+    "longitude": 83.2185,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #82 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 82,
+    "throughput_mteu": 0.8
+  },
+  {
+    "id": "kolkata",
+    "name_en": "Port of Kolkata",
+    "name_zh": "加尔各答港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 22.5354,
+    "longitude": 88.3234,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #83 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 83,
+    "throughput_mteu": 0.7
+  },
+  {
+    "id": "chittagong",
+    "name_en": "Port of Chittagong",
+    "name_zh": "吉大港",
+    "name_zh_type": "official",
+    "country": "Bangladesh",
+    "latitude": 22.3092,
+    "longitude": 91.7896,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #84 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 84,
+    "throughput_mteu": 3.2
+  },
+  {
+    "id": "cochin",
+    "name_en": "Port of Cochin",
+    "name_zh": "科钦港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 9.9312,
+    "longitude": 76.2673,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #85 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 85,
+    "throughput_mteu": 0.6
+  },
+  {
+    "id": "karachi",
+    "name_en": "Port of Karachi",
+    "name_zh": "卡拉奇港",
+    "name_zh_type": "official",
+    "country": "Pakistan",
+    "latitude": 24.8607,
+    "longitude": 66.9904,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #86 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 86,
+    "throughput_mteu": 0.6
+  },
+  {
+    "id": "fujairah",
+    "name_en": "Port of Fujairah",
+    "name_zh": "富查伊拉港",
+    "name_zh_type": "official",
+    "country": "United Arab Emirates",
+    "latitude": 25.1288,
+    "longitude": 56.3265,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #87 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 87,
+    "throughput_mteu": 1.8
+  },
+  {
+    "id": "dammam",
+    "name_en": "King Abdulaziz Port (Dammam)",
+    "name_zh": "达曼港",
+    "name_zh_type": "official",
+    "country": "Saudi Arabia",
+    "latitude": 26.4207,
+    "longitude": 50.0888,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #88 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 88,
+    "throughput_mteu": 0.4
+  },
+  {
+    "id": "aqaba",
+    "name_en": "Port of Aqaba",
+    "name_zh": "亚喀巴港",
+    "name_zh_type": "official",
+    "country": "Jordan",
+    "latitude": 29.5319,
+    "longitude": 35.0036,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #89 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 89,
+    "throughput_mteu": 0.2
+  },
+  {
+    "id": "haifa",
+    "name_en": "Port of Haifa",
+    "name_zh": "海法港",
+    "name_zh_type": "official",
+    "country": "Israel",
+    "latitude": 32.794,
+    "longitude": 34.9896,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #90 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 90,
+    "throughput_mteu": 1.6
+  },
+  {
+    "id": "ashdod",
+    "name_en": "Port of Ashdod",
+    "name_zh": "阿什杜德港",
+    "name_zh_type": "official",
+    "country": "Israel",
+    "latitude": 31.8111,
+    "longitude": 34.6556,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #91 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 91,
+    "throughput_mteu": 1.5
+  },
+  {
+    "id": "mersin",
+    "name_en": "Port of Mersin",
+    "name_zh": "梅尔辛港",
+    "name_zh_type": "official",
+    "country": "Turkey",
+    "latitude": 36.8121,
+    "longitude": 34.6415,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #92 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 92,
+    "throughput_mteu": 1.8
+  },
+  {
+    "id": "izmir",
+    "name_en": "Port of Izmir",
+    "name_zh": "伊兹密尔港",
+    "name_zh_type": "official",
+    "country": "Turkey",
+    "latitude": 38.4237,
+    "longitude": 26.7188,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #93 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 93,
+    "throughput_mteu": 1
+  },
+  {
+    "id": "constanta",
+    "name_en": "Port of Constanța",
+    "name_zh": "康斯坦察港",
+    "name_zh_type": "official",
+    "country": "Romania",
+    "latitude": 44.1598,
+    "longitude": 28.6388,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #94 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 94,
+    "throughput_mteu": 0.9
+  },
+  {
+    "id": "odessa",
+    "name_en": "Port of Odesa",
+    "name_zh": "敖德萨港",
+    "name_zh_type": "official",
+    "country": "Ukraine",
+    "latitude": 46.4825,
+    "longitude": 30.7233,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #95 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 95,
+    "throughput_mteu": 0.8
+  },
+  {
+    "id": "varna",
+    "name_en": "Port of Varna",
+    "name_zh": "瓦尔纳港",
+    "name_zh_type": "official",
+    "country": "Bulgaria",
+    "latitude": 43.2047,
+    "longitude": 27.9106,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #96 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 96,
+    "throughput_mteu": 0.3
+  },
+  {
+    "id": "koper",
+    "name_en": "Port of Koper",
+    "name_zh": "科佩尔港",
+    "name_zh_type": "official",
+    "country": "Slovenia",
+    "latitude": 45.5481,
+    "longitude": 13.7306,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #97 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 97,
+    "throughput_mteu": 1
+  },
+  {
+    "id": "naples",
+    "name_en": "Port of Naples",
+    "name_zh": "那不勒斯港",
+    "name_zh_type": "official",
+    "country": "Italy",
+    "latitude": 40.8381,
+    "longitude": 14.2658,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #98 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 98,
+    "throughput_mteu": 0.6
+  },
+  {
+    "id": "livorno",
+    "name_en": "Port of Livorno",
+    "name_zh": "里窝那港",
+    "name_zh_type": "official",
+    "country": "Italy",
+    "latitude": 43.5485,
+    "longitude": 10.3106,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #99 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 99,
+    "throughput_mteu": 0.5
+  },
+  {
+    "id": "cartagena-colombia",
+    "name_en": "Port of Cartagena (Colombia)",
+    "name_zh": "卡塔赫纳港",
+    "name_zh_type": "official",
+    "country": "Colombia",
+    "latitude": 10.391,
+    "longitude": -75.4794,
+    "location_accuracy": "exact",
+    "period": "Modern Container Era",
+    "trade_network": [
+      "Modern Container Shipping"
+    ],
+    "historical_role": "Major global container port; rank #100 by TEU.",
+    "source": "Lloyd's List Top 100; 2023",
+    "rank_modern": 100,
+    "throughput_mteu": 2.9
+  },
+  {
+    "id": "alexandria",
+    "name_en": "Port of Alexandria",
+    "name_zh": "亚历山大港",
+    "name_zh_type": "official",
+    "country": "Egypt",
+    "latitude": 31.1981,
+    "longitude": 29.8942,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Major Mediterranean grain and luxury trade hub; Ptolemaic and Roman Egypt",
+    "source": "Ancient Mediterranean trade; Ptolemaic Egypt",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "tyre",
+    "name_en": "Tyre",
+    "name_zh": "提尔港",
+    "name_zh_type": "official",
+    "country": "Lebanon",
+    "latitude": 33.2708,
+    "longitude": 35.1961,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Phoenician Trade Network",
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Phoenician and Hellenistic maritime power; purple dye and timber trade",
+    "source": "Phoenician trade; Mediterranean antiquity",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "sidon",
+    "name_en": "Sidon",
+    "name_zh": "西顿港",
+    "name_zh_type": "official",
+    "country": "Lebanon",
+    "latitude": 33.5575,
+    "longitude": 35.3719,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Phoenician Trade Network"
+    ],
+    "historical_role": "Phoenician port; glass and purple dye trade",
+    "source": "Phoenician trade; Mediterranean antiquity",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "byblos",
+    "name_en": "Byblos",
+    "name_zh": "比布鲁斯港",
+    "name_zh_type": "official",
+    "country": "Lebanon",
+    "latitude": 34.1211,
+    "longitude": 35.6481,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Phoenician Trade Network"
+    ],
+    "historical_role": "Ancient Phoenician port; papyrus and timber trade with Egypt",
+    "source": "Phoenician trade; Bronze Age Mediterranean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "carthage",
+    "name_en": "Carthage",
+    "name_zh": "迦太基港（位置为推测）",
+    "name_zh_type": "official",
+    "country": "Tunisia",
+    "latitude": 36.8531,
+    "longitude": 10.3233,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Phoenician Trade Network",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Punic naval and commercial hub; Mediterranean grain and metals",
+    "source": "Punic/Roman Mediterranean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "ostia",
+    "name_en": "Ostia",
+    "name_zh": "奥斯蒂亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Italy",
+    "latitude": 41.7592,
+    "longitude": 12.2811,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Port of Rome; major grain and supply hub for the Roman Empire",
+    "source": "Roman imperial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "puteoli",
+    "name_en": "Puteoli (Pozzuoli)",
+    "name_zh": "普特奥利港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Italy",
+    "latitude": 40.8225,
+    "longitude": 14.1197,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Chief port of Rome for eastern grain and Alexandrian trade",
+    "source": "Roman imperial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "caesarea-maritima",
+    "name_en": "Caesarea Maritima",
+    "name_zh": "凯撒利亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Israel",
+    "latitude": 32.5014,
+    "longitude": 34.8917,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Herodian and Roman harbour; Judea maritime gateway",
+    "source": "Roman Palestine",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "berenice",
+    "name_en": "Berenice (Berenike)",
+    "name_zh": "贝雷尼刻港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Egypt",
+    "latitude": 23.9083,
+    "longitude": 35.4667,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade",
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Red Sea terminus of Roman desert route; Indian Ocean trade",
+    "source": "Roman Red Sea/Indian Ocean trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "myos-hormos",
+    "name_en": "Myos Hormos",
+    "name_zh": "米奥斯霍尔莫斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Egypt",
+    "latitude": 26.1667,
+    "longitude": 34.0833,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Roman Red Sea port; India and East Africa trade",
+    "source": "Roman Red Sea trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "leptis-magna",
+    "name_en": "Leptis Magna",
+    "name_zh": "大莱普提斯港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Libya",
+    "latitude": 32.6383,
+    "longitude": 14.2906,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Roman North African grain and olive oil export hub",
+    "source": "Roman Africa",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "ephesus",
+    "name_en": "Ephesus",
+    "name_zh": "以弗所港",
+    "name_zh_type": "official",
+    "country": "Turkey",
+    "latitude": 37.9397,
+    "longitude": 27.3411,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Major Aegean and Asia Minor harbour; Roman provincial trade",
+    "source": "Hellenistic/Roman Asia Minor",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "rhodes",
+    "name_en": "Rhodes",
+    "name_zh": "罗得港",
+    "name_zh_type": "official",
+    "country": "Greece",
+    "latitude": 36.4511,
+    "longitude": 28.2289,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Hellenistic naval and commercial hub; eastern Mediterranean",
+    "source": "Hellenistic Mediterranean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "delos",
+    "name_en": "Delos",
+    "name_zh": "提洛岛港",
+    "name_zh_type": "official",
+    "country": "Greece",
+    "latitude": 37.3967,
+    "longitude": 25.2672,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Sacred Aegean entrepôt; slave and grain trade",
+    "source": "Hellenistic Aegean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "syracuse",
+    "name_en": "Syracuse",
+    "name_zh": "叙拉古港",
+    "name_zh_type": "official",
+    "country": "Italy",
+    "latitude": 37.0758,
+    "longitude": 15.2928,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Greek and Roman Sicily; grain and Mediterranean trade",
+    "source": "Greek/Roman Sicily",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "massalia",
+    "name_en": "Massalia (Marseille)",
+    "name_zh": "马萨利亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "France",
+    "latitude": 43.2965,
+    "longitude": 5.3698,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Greek colony and Roman port; western Mediterranean trade",
+    "source": "Greek/Roman Gaul",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "gades",
+    "name_en": "Gades (Cádiz)",
+    "name_zh": "加的斯港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 36.5271,
+    "longitude": -6.2886,
+    "location_accuracy": "exact",
+    "period": "Ancient",
+    "trade_network": [
+      "Phoenician Trade Network",
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Phoenician and Roman port; Atlantic and Mediterranean gateway",
+    "source": "Phoenician/Roman Iberia",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "muziris",
+    "name_en": "Muziris",
+    "name_zh": "穆齐里斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 10.1589,
+    "longitude": 76.2081,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade",
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Roman–Indian Ocean pepper and spice trade hub",
+    "source": "Roman–India trade; Periplous",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "arikamedu",
+    "name_en": "Arikamedu",
+    "name_zh": "阿里卡梅杜港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 11.9017,
+    "longitude": 79.8342,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Indo-Roman port; beads and Mediterranean goods",
+    "source": "Roman–India trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "canopus",
+    "name_en": "Canopus",
+    "name_zh": "卡诺普斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Egypt",
+    "latitude": 31.3167,
+    "longitude": 30.0333,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Egyptian religious and trade port near Alexandria",
+    "source": "Ptolemaic Egypt",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "thapsus",
+    "name_en": "Thapsus",
+    "name_zh": "塔普苏斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Tunisia",
+    "latitude": 35.6231,
+    "longitude": 11.0442,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Roman North African port; grain and olive trade",
+    "source": "Roman Africa",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cyrene",
+    "name_en": "Cyrene (Apollonia)",
+    "name_zh": "昔兰尼港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Libya",
+    "latitude": 32.9017,
+    "longitude": 21.9633,
+    "location_accuracy": "estimated",
+    "period": "Ancient",
+    "trade_network": [
+      "Roman Maritime Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Greek and Roman Cyrenaica; grain and silphium",
+    "source": "Hellenistic/Roman North Africa",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "venice",
+    "name_en": "Port of Venice",
+    "name_zh": "威尼斯港",
+    "name_zh_type": "official",
+    "country": "Italy",
+    "latitude": 45.4408,
+    "longitude": 12.3155,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Venetian Republic maritime empire; Mediterranean and Levant trade",
+    "source": "Venetian Republic; medieval maritime trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "genoa-historical",
+    "name_en": "Port of Genoa (medieval)",
+    "name_zh": "热那亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Italy",
+    "latitude": 44.4056,
+    "longitude": 8.9463,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Genoese maritime republic; Black Sea and Mediterranean trade",
+    "source": "Medieval Genoese trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "constantinople",
+    "name_en": "Constantinople (Byzantium)",
+    "name_zh": "君士坦丁堡港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Turkey",
+    "latitude": 41.0082,
+    "longitude": 28.9784,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Mediterranean Trade",
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Byzantine and Ottoman capital; Silk Road and Black Sea terminus",
+    "source": "Byzantine/Ottoman; Silk Road terminus",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "aden",
+    "name_en": "Port of Aden",
+    "name_zh": "亚丁港",
+    "name_zh_type": "official",
+    "country": "Yemen",
+    "latitude": 12.7855,
+    "longitude": 44.9892,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Indian Ocean and Red Sea entrepôt; medieval Islamic trade",
+    "source": "Indian Ocean trade; medieval Islamic period",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "malacca",
+    "name_en": "Port of Malacca",
+    "name_zh": "马六甲港",
+    "name_zh_type": "official",
+    "country": "Malaysia",
+    "latitude": 2.1896,
+    "longitude": 102.2501,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Strait of Malacca spice entrepôt; Sultanate of Malacca",
+    "source": "Strait of Malacca; spice trade 14th–16th c.",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "quanzhou",
+    "name_en": "Port of Quanzhou (Zayton)",
+    "name_zh": "泉州港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 24.9139,
+    "longitude": 118.6758,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Key Maritime Silk Road port in Song–Yuan China",
+    "source": "Maritime Silk Road; Song–Yuan",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "hangzhou-port",
+    "name_en": "Port of Hangzhou",
+    "name_zh": "杭州港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 30.2741,
+    "longitude": 120.1551,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Grand Canal terminus; Song capital and maritime trade",
+    "source": "Song China; Grand Canal",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "guangzhou-medieval",
+    "name_en": "Port of Guangzhou (Canton, medieval)",
+    "name_zh": "广州港（唐宋）",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 23.1291,
+    "longitude": 113.2644,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Tang–Song maritime gateway; Arab and Persian trade",
+    "source": "Maritime Silk Road; Tang–Song",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "hormuz",
+    "name_en": "Hormuz",
+    "name_zh": "霍尔木兹港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Iran",
+    "latitude": 27.0833,
+    "longitude": 56.4667,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Persian Gulf entrepôt; India and China trade",
+    "source": "Medieval Persian Gulf trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "kilwa",
+    "name_en": "Kilwa Kisiwani",
+    "name_zh": "基尔瓦港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Tanzania",
+    "latitude": -8.9597,
+    "longitude": 39.4967,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Swahili coast gold and ivory trade; Indian Ocean network",
+    "source": "Swahili coast; Indian Ocean trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "zanzibar",
+    "name_en": "Zanzibar (Stone Town)",
+    "name_zh": "桑给巴尔港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Tanzania",
+    "latitude": -6.1659,
+    "longitude": 39.2026,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Swahili and Omani spice and slave trade hub",
+    "source": "Indian Ocean trade; Omani period",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "mogadishu",
+    "name_en": "Mogadishu",
+    "name_zh": "摩加迪沙港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Somalia",
+    "latitude": 2.0371,
+    "longitude": 45.3438,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Medieval Somali port; Indian Ocean and Arabian trade",
+    "source": "Medieval East Africa",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "palembang",
+    "name_en": "Palembang (Srivijaya)",
+    "name_zh": "室利佛逝港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": -2.9911,
+    "longitude": 104.7567,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Srivijaya capital; Maritime Silk Road and Malay archipelago",
+    "source": "Srivijaya; Maritime Silk Road",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "calicut",
+    "name_en": "Port of Calicut (Kozhikode)",
+    "name_zh": "卡利卡特港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 11.2588,
+    "longitude": 75.7804,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Malabar pepper and spice trade; Vasco da Gama 1498",
+    "source": "Spice trade; medieval India",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cambay",
+    "name_en": "Cambay (Khambhat)",
+    "name_zh": "坎贝港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 22.3,
+    "longitude": 72.6167,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Gulf of Cambay trade; cotton and indigo to Arabia",
+    "source": "Medieval Indian Ocean trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "surat",
+    "name_en": "Surat",
+    "name_zh": "苏拉特港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Mughal and European trade; textiles and Indian Ocean",
+    "source": "Medieval–early modern India",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "muscat-historical",
+    "name_en": "Muscat",
+    "name_zh": "马斯喀特港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Oman",
+    "latitude": 23.588,
+    "longitude": 58.3829,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Omani and Indian Ocean trade; Arabian Sea gateway",
+    "source": "Medieval Oman; Indian Ocean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "bruges",
+    "name_en": "Bruges",
+    "name_zh": "布鲁日港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Belgium",
+    "latitude": 51.2093,
+    "longitude": 3.2247,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Mediterranean Trade",
+      "Hanseatic League"
+    ],
+    "historical_role": "Medieval Flanders wool and cloth trade; Hanseatic link",
+    "source": "Medieval Flanders; Hanseatic",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "lubeck",
+    "name_en": "Lübeck",
+    "name_zh": "吕贝克港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Germany",
+    "latitude": 53.8655,
+    "longitude": 10.6866,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Hanseatic League"
+    ],
+    "historical_role": "Hanseatic League leading port; Baltic–North Sea trade",
+    "source": "Hanseatic League",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "bergen",
+    "name_en": "Bergen",
+    "name_zh": "卑尔根港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Norway",
+    "latitude": 60.3913,
+    "longitude": 5.3221,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Hanseatic League"
+    ],
+    "historical_role": "Hanseatic Kontor; Norwegian fish and timber trade",
+    "source": "Hanseatic League; Norway",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "novgorod",
+    "name_en": "Novgorod",
+    "name_zh": "诺夫哥罗德港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Russia",
+    "latitude": 58.521,
+    "longitude": 31.275,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Hanseatic League"
+    ],
+    "historical_role": "Hanseatic trade with Rus; Baltic–Volga route",
+    "source": "Hanseatic League; medieval Rus",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "ceuta",
+    "name_en": "Ceuta",
+    "name_zh": "休达港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Spain",
+    "latitude": 35.8894,
+    "longitude": -5.3197,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Strait of Gibraltar; medieval Islamic and Portuguese",
+    "source": "Medieval Maghreb; Portuguese conquest",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "caffa",
+    "name_en": "Caffa (Feodosiya)",
+    "name_zh": "卡法港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Ukraine",
+    "latitude": 45.0319,
+    "longitude": 35.3825,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Genoese Black Sea colony; slave and grain trade",
+    "source": "Genoese Black Sea trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "tana",
+    "name_en": "Tana (Azov)",
+    "name_zh": "塔纳港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Russia",
+    "latitude": 47.1056,
+    "longitude": 39.4167,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Venetian/Genoese Black Sea trade; Silk Road northern route",
+    "source": "Medieval Black Sea trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "sofala",
+    "name_en": "Sofala",
+    "name_zh": "索法拉港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Mozambique",
+    "latitude": -20.1333,
+    "longitude": 34.75,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Gold and ivory trade; Swahili–Arab network",
+    "source": "Medieval East Africa; Indian Ocean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "malindi",
+    "name_en": "Malindi",
+    "name_zh": "马林迪港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Kenya",
+    "latitude": -3.2192,
+    "longitude": 40.1169,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Swahili port; Chinese contacts and Indian Ocean trade",
+    "source": "Medieval Swahili coast",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "barus",
+    "name_en": "Barus",
+    "name_zh": "巴鲁斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": 2.0333,
+    "longitude": 98.3833,
+    "location_accuracy": "estimated",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade"
+    ],
+    "historical_role": "Sumatran camphor and resin trade; Srivijaya",
+    "source": "Medieval Indonesian trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "champa-port",
+    "name_en": "Champa ports (Qui Nhơn)",
+    "name_zh": "占城港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Vietnam",
+    "latitude": 13.7696,
+    "longitude": 109.231,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Maritime Silk Road"
+    ],
+    "historical_role": "Maritime Silk Road; sandalwood and ceramics",
+    "source": "Champa; Maritime Silk Road",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "tunis-port",
+    "name_en": "Tunis (La Goulette)",
+    "name_zh": "突尼斯港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Tunisia",
+    "latitude": 36.8189,
+    "longitude": 10.3058,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Medieval Ifriqiya; Mediterranean and Saharan trade",
+    "source": "Medieval Maghreb",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "suez-medieval",
+    "name_en": "Suez (medieval)",
+    "name_zh": "苏伊士港（中世纪）",
+    "name_zh_type": "official",
+    "country": "Egypt",
+    "latitude": 29.9668,
+    "longitude": 32.5498,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Mediterranean Trade"
+    ],
+    "historical_role": "Red Sea terminus; India and Hijaz trade",
+    "source": "Medieval Red Sea trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "lisbon",
+    "name_en": "Port of Lisbon",
+    "name_zh": "里斯本港",
+    "name_zh_type": "official",
+    "country": "Portugal",
+    "latitude": 38.7223,
+    "longitude": -9.1393,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Portuguese Age of Discovery; India and Brazil routes",
+    "source": "Age of Discovery; Portuguese voyages",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "seville",
+    "name_en": "Port of Seville",
+    "name_zh": "塞维利亚港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 37.3891,
+    "longitude": -5.9845,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Casa de Contratación; Spanish Americas trade and treasure fleet",
+    "source": "Spanish Empire; Indies trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cadiz",
+    "name_en": "Cádiz",
+    "name_zh": "加的斯港",
+    "name_zh_type": "official",
+    "country": "Spain",
+    "latitude": 36.5271,
+    "longitude": -6.2886,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish Atlantic gateway; Americas and silver fleet",
+    "source": "Spanish Empire; Atlantic trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "goa",
+    "name_en": "Goa (Velha Goa)",
+    "name_zh": "果阿港",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 15.5017,
+    "longitude": 73.9117,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Portuguese Estado da Índia; Asian spice and horse trade",
+    "source": "Portuguese colonial India",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "macau",
+    "name_en": "Macau",
+    "name_zh": "澳门港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 22.1987,
+    "longitude": 113.5439,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Portuguese China trade; silk and silver with Japan",
+    "source": "Portuguese Macau; Asia trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "nagasaki-historical",
+    "name_en": "Nagasaki",
+    "name_zh": "长崎港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 32.7503,
+    "longitude": 129.8772,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Portuguese and Dutch gateway; closed-country Japan trade",
+    "source": "Tokugawa period; Dejima",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "batavia",
+    "name_en": "Batavia (Jakarta)",
+    "name_zh": "巴达维亚港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": -6.1352,
+    "longitude": 106.813,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Dutch VOC headquarters; spice and Asian trade",
+    "source": "Dutch East India Company (VOC)",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "banten",
+    "name_en": "Banten",
+    "name_zh": "万丹港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Indonesia",
+    "latitude": -6.0333,
+    "longitude": 106.15,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Pepper port; Dutch and English competition",
+    "source": "Early modern Indonesian trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "portobelo",
+    "name_en": "Portobelo",
+    "name_zh": "波托贝洛港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Panama",
+    "latitude": 9.5531,
+    "longitude": -79.6547,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish treasure fleet; trans-isthmus silver route",
+    "source": "Spanish Americas; treasure fleet",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cartagena-indias",
+    "name_en": "Cartagena de Indias",
+    "name_zh": "卡塔赫纳港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Colombia",
+    "latitude": 10.3997,
+    "longitude": -75.5144,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish Main; slave and gold trade; Caribbean defence",
+    "source": "Spanish Empire; Caribbean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "veracruz",
+    "name_en": "Veracruz",
+    "name_zh": "韦拉克鲁斯港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Mexico",
+    "latitude": 19.199,
+    "longitude": -96.1586,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish Mexico gateway; silver and Atlantic trade",
+    "source": "Spanish Empire; New Spain",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "bristol",
+    "name_en": "Bristol",
+    "name_zh": "布里斯托尔港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "United Kingdom",
+    "latitude": 51.4545,
+    "longitude": -2.5879,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Atlantic trade; tobacco and slave trade",
+    "source": "British Atlantic trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "amsterdam-historical",
+    "name_en": "Amsterdam",
+    "name_zh": "阿姆斯特丹港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Netherlands",
+    "latitude": 52.3676,
+    "longitude": 4.9041,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Dutch Golden Age; VOC and Baltic trade",
+    "source": "Dutch Republic; VOC",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "acapulco",
+    "name_en": "Acapulco",
+    "name_zh": "阿卡普尔科港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Mexico",
+    "latitude": 16.8494,
+    "longitude": -99.9081,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Manila galleon Pacific terminus; Asia–Americas silver trade",
+    "source": "Spanish Manila galleon",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "havana",
+    "name_en": "Havana",
+    "name_zh": "哈瓦那港",
+    "name_zh_type": "official",
+    "country": "Cuba",
+    "latitude": 23.1365,
+    "longitude": -82.3586,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish Caribbean fleet assembly; sugar and tobacco",
+    "source": "Spanish Empire; Caribbean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "panama-viejo",
+    "name_en": "Panamá Viejo",
+    "name_zh": "旧巴拿马港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Panama",
+    "latitude": 9.0092,
+    "longitude": -79.4847,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Spanish Pacific port; Peru silver to Spain",
+    "source": "Spanish Empire; Peru route",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "santo-domingo-hist",
+    "name_en": "Santo Domingo",
+    "name_zh": "圣多明各港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "Dominican Republic",
+    "latitude": 18.4861,
+    "longitude": -69.9312,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "First Spanish American port; Caribbean and Atlantic",
+    "source": "Spanish Empire; early Caribbean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "nome-de-dieu",
+    "name_en": "Nombre de Dios",
+    "name_zh": "诺姆布雷德迪奥斯港（音译，位置为推测）",
+    "name_zh_type": "transliteration",
+    "country": "Panama",
+    "latitude": 9.5767,
+    "longitude": -79.4711,
+    "location_accuracy": "estimated",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Early Spanish isthmus port; treasure route",
+    "source": "Spanish Americas",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "liverpool",
+    "name_en": "Port of Liverpool",
+    "name_zh": "利物浦港",
+    "name_zh_type": "official",
+    "country": "United Kingdom",
+    "latitude": 53.4084,
+    "longitude": -2.9916,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "British Industrial Revolution; cotton, sugar and slave trade",
+    "source": "British industrial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "london-docks",
+    "name_en": "Port of London",
+    "name_zh": "伦敦港",
+    "name_zh_type": "official",
+    "country": "United Kingdom",
+    "latitude": 51.5074,
+    "longitude": -0.1278,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "World's largest port in 19th–early 20th c.; imperial trade",
+    "source": "British Empire; industrial era",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "glasgow",
+    "name_en": "Port of Glasgow",
+    "name_zh": "格拉斯哥港",
+    "name_zh_type": "official",
+    "country": "United Kingdom",
+    "latitude": 55.8642,
+    "longitude": -4.2518,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Scottish industrial and transatlantic trade",
+    "source": "British industrial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "boston-port",
+    "name_en": "Port of Boston",
+    "name_zh": "波士顿港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 42.3601,
+    "longitude": -71.0589,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Colonial and 19th-century Atlantic trade; tea and textiles",
+    "source": "US Atlantic trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "philadelphia-docks",
+    "name_en": "Port of Philadelphia",
+    "name_zh": "费城港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 39.9526,
+    "longitude": -75.1652,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Major US industrial port; coal and immigration",
+    "source": "US industrial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "baltimore-docks",
+    "name_en": "Port of Baltimore",
+    "name_zh": "巴尔的摩港",
+    "name_zh_type": "official",
+    "country": "United States",
+    "latitude": 39.2904,
+    "longitude": -76.6122,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Chesapeake trade; grain and tobacco exports",
+    "source": "US Atlantic port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "kobe-port",
+    "name_en": "Port of Kobe",
+    "name_zh": "神户港",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 34.6913,
+    "longitude": 135.195,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Meiji open port; silk and tea exports",
+    "source": "Meiji Japan; Treaty ports",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "bombay-docks",
+    "name_en": "Bombay (Mumbai) docks",
+    "name_zh": "孟买港（殖民时期）",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 18.9388,
+    "longitude": 72.8354,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "British India gateway; cotton and opium trade",
+    "source": "British Raj; Indian Ocean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "calcutta-docks",
+    "name_en": "Calcutta (Kolkata) docks",
+    "name_zh": "加尔各答港（殖民时期）",
+    "name_zh_type": "official",
+    "country": "India",
+    "latitude": 22.5354,
+    "longitude": 88.3234,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "British India jute and tea; Bengal trade",
+    "source": "British Raj; Bengal",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "yokohama-historical",
+    "name_en": "Port of Yokohama (Meiji)",
+    "name_zh": "横滨港（明治）",
+    "name_zh_type": "official",
+    "country": "Japan",
+    "latitude": 35.4437,
+    "longitude": 139.638,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "First Treaty port; silk and tea to world markets",
+    "source": "Meiji Japan; Treaty of Kanagawa",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "valparaiso",
+    "name_en": "Valparaíso",
+    "name_zh": "瓦尔帕莱索港",
+    "name_zh_type": "official",
+    "country": "Chile",
+    "latitude": -33.0472,
+    "longitude": -71.6127,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Pacific coast hub; nitrate and copper exports",
+    "source": "Chilean Pacific trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "marseille-industrial",
+    "name_en": "Port of Marseille (industrial)",
+    "name_zh": "马赛港（工业时代）",
+    "name_zh_type": "official",
+    "country": "France",
+    "latitude": 43.2965,
+    "longitude": 5.3698,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "French imperial and colonial trade; Suez traffic",
+    "source": "French Empire; Mediterranean",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "saint-petersburg-port",
+    "name_en": "Port of Saint Petersburg",
+    "name_zh": "圣彼得堡港",
+    "name_zh_type": "official",
+    "country": "Russia",
+    "latitude": 59.9343,
+    "longitude": 30.3351,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Russian Baltic gateway; imperial capital port",
+    "source": "Russian Empire",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "danzig",
+    "name_en": "Danzig (Gdańsk)",
+    "name_zh": "但泽港",
+    "name_zh_type": "official",
+    "country": "Poland",
+    "latitude": 54.352,
+    "longitude": 18.6466,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Baltic grain and timber; Hanseatic and Prussian",
+    "source": "Baltic trade; industrial era",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "rotterdam-industrial",
+    "name_en": "Port of Rotterdam (industrial)",
+    "name_zh": "鹿特丹港（工业时代）",
+    "name_zh_type": "official",
+    "country": "Netherlands",
+    "latitude": 51.9225,
+    "longitude": 4.4792,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Rhine gateway; colonial and European trade",
+    "source": "Dutch/Belgian industrial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "havana-industrial",
+    "name_en": "Havana (industrial)",
+    "name_zh": "哈瓦那港（工业时代）",
+    "name_zh_type": "official",
+    "country": "Cuba",
+    "latitude": 23.1365,
+    "longitude": -82.3586,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Sugar and tobacco exports; Caribbean hub",
+    "source": "Caribbean industrial trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "rio-janeiro-port",
+    "name_en": "Port of Rio de Janeiro",
+    "name_zh": "里约热内卢港",
+    "name_zh_type": "official",
+    "country": "Brazil",
+    "latitude": -22.9068,
+    "longitude": -43.1729,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Brazilian coffee and slave trade; imperial port",
+    "source": "Brazilian Empire",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "buenos-aires-port",
+    "name_en": "Port of Buenos Aires",
+    "name_zh": "布宜诺斯艾利斯港",
+    "name_zh_type": "official",
+    "country": "Argentina",
+    "latitude": -34.6037,
+    "longitude": -58.3816,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "La Plata trade; meat and grain exports",
+    "source": "Argentine industrial port",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "tangier-historical",
+    "name_en": "Tangier (international zone)",
+    "name_zh": "丹吉尔港",
+    "name_zh_type": "official",
+    "country": "Morocco",
+    "latitude": 35.7595,
+    "longitude": -5.834,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "International port; Mediterranean and Atlantic",
+    "source": "Morocco; international zone",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "algiers-port",
+    "name_en": "Port of Algiers",
+    "name_zh": "阿尔及尔港",
+    "name_zh_type": "official",
+    "country": "Algeria",
+    "latitude": 36.7538,
+    "longitude": 3.0588,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "French Algeria; Mediterranean trade",
+    "source": "French Algeria",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "canton-system",
+    "name_en": "Guangzhou (Canton System)",
+    "name_zh": "广州港（一口通商）",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 23.1291,
+    "longitude": 113.2644,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Maritime Silk Road",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Single port for Western trade under Qing Canton System; tea and silk exports.",
+    "source": "Canton System; 18th–19th c.",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "surat-historical",
+    "name_en": "Surat (Mughal period)",
+    "name_zh": "苏拉特港（音译）",
+    "name_zh_type": "transliteration",
+    "country": "India",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Indian Ocean Trade",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Mughal India gateway; English and Dutch factories; textiles.",
+    "source": "Mughal and European trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cape-town-historical",
+    "name_en": "Cape Town (VOC)",
+    "name_zh": "开普敦港",
+    "name_zh_type": "official",
+    "country": "South Africa",
+    "latitude": -33.9249,
+    "longitude": 18.4241,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Age of Exploration Routes",
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "Dutch VOC refreshment station; gateway to Indian Ocean.",
+    "source": "VOC; 17th c.",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "cork",
+    "name_en": "Port of Cork",
+    "name_zh": "科克港",
+    "name_zh_type": "official",
+    "country": "Ireland",
+    "latitude": 51.8985,
+    "longitude": -8.4756,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Irish emigration and butter exports; transatlantic trade.",
+    "source": "British imperial trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "halifax",
+    "name_en": "Port of Halifax",
+    "name_zh": "哈利法克斯港",
+    "name_zh_type": "official",
+    "country": "Canada",
+    "latitude": 44.6488,
+    "longitude": -63.5752,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "North Atlantic gateway; wartime convoy port.",
+    "source": "Canadian maritime history",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "nantes",
+    "name_en": "Port of Nantes",
+    "name_zh": "南特港",
+    "name_zh_type": "official",
+    "country": "France",
+    "latitude": 47.2184,
+    "longitude": -1.5536,
+    "location_accuracy": "exact",
+    "period": "Age of Exploration",
+    "trade_network": [
+      "Colonial Trade Networks"
+    ],
+    "historical_role": "French slave trade and colonial commerce; 18th c.",
+    "source": "French Atlantic trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "bordeaux",
+    "name_en": "Port of Bordeaux",
+    "name_zh": "波尔多港",
+    "name_zh_type": "official",
+    "country": "France",
+    "latitude": 44.8378,
+    "longitude": -0.5792,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Wine and colonial trade; Atlantic gateway.",
+    "source": "French maritime trade",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "danzig-medieval",
+    "name_en": "Danzig (Hanseatic)",
+    "name_zh": "但泽港",
+    "name_zh_type": "official",
+    "country": "Poland",
+    "latitude": 54.352,
+    "longitude": 18.6466,
+    "location_accuracy": "exact",
+    "period": "Medieval",
+    "trade_network": [
+      "Hanseatic League"
+    ],
+    "historical_role": "Hanseatic grain and timber; Baltic trade.",
+    "source": "Hanseatic League",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "fuzhou-treaty",
+    "name_en": "Fuzhou (Treaty port)",
+    "name_zh": "福州港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 26.0745,
+    "longitude": 119.2965,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Colonial Trade Networks",
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Treaty port; tea trade and naval yard.",
+    "source": "Treaty of Nanjing; 19th c.",
+    "rank_modern": null,
+    "throughput_mteu": null
+  },
+  {
+    "id": "ningbo-treaty",
+    "name_en": "Ningbo (Treaty port)",
+    "name_zh": "宁波港",
+    "name_zh_type": "official",
+    "country": "China",
+    "latitude": 29.8683,
+    "longitude": 121.544,
+    "location_accuracy": "exact",
+    "period": "Industrial",
+    "trade_network": [
+      "Colonial Trade Networks",
+      "Industrial Shipping Networks"
+    ],
+    "historical_role": "Treaty port; East China trade.",
+    "source": "Treaty of Nanjing; 19th c.",
+    "rank_modern": null,
+    "throughput_mteu": null
+  }
+]
